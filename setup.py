@@ -10,7 +10,7 @@ with io.open(path.join(this_directory, 'README.md'), encoding='utf-8') as f:
 
 setup(
     name='wappalyzer',
-    version='2.0.4',
+    version='2.0.5',
     description='Wappalyzer-based tech stack detection library',
     long_description=desc,
     long_description_content_type='text/markdown',

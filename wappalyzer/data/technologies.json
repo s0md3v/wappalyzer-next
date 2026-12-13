@@ -584,6 +584,20 @@
         "saas": true,
         "website": "https://adfox.yandex.ru"
     },
+    "AEPress": {
+        "cats": [
+            6
+        ],
+        "description": "AEPress is an ecommerce platform developed by AE Digital for Brazilian storefronts.",
+        "icon": "AEPress.svg",
+        "js": {
+            "AEPress.version": "^([0-9]+(?:\\.[0-9]+){2})$\\;version:\\1"
+        },
+        "meta": {
+            "generator": "^AEPress(?: ([0-9]+(?:\\.[0-9]+){2}))?$\\;version:\\1"
+        },
+        "website": "https://ae.digital"
+    },
     "AFThemes CoverNews": {
         "cats": [
             80
@@ -962,6 +976,27 @@
         "scriptSrc": "(?:^|/)awstats_misc_tracker\\.js(?:\\?|$)",
         "website": "https://awstats.sourceforge.net"
     },
+    "AXENTRA OS": {
+        "cats": [
+            84,
+            100
+        ],
+        "description": "AXENTRA OS is a Shopify app for customer accounts, loyalty, order management, returns, subscriptions, reviews, and other post-purchase features.",
+        "icon": "AXENTRA OS.png",
+        "implies": "Shopify",
+        "js": {
+            "axentraFetchCached": "",
+            "axentraLoadScript": ""
+        },
+        "pricing": [
+            "freemium",
+            "mid",
+            "recurring",
+            "payg"
+        ],
+        "saas": true,
+        "website": "https://axentraos.com"
+    },
     "Aacio": {
         "cats": [
             6
@@ -1062,6 +1097,17 @@
         "saas": true,
         "scriptSrc": "www\\.aboutmyclinic\\.com",
         "website": "https://www.aboutmyclinic.com"
+    },
+    "Abr Vira CDN": {
+        "cats": [
+            31
+        ],
+        "description": "Abr Vira CDN is a content delivery network with edge locations in Iran.",
+        "headers": {
+            "server": "^vira-cdn$"
+        },
+        "icon": "Abr-Vira-CDN.png",
+        "website": "https://viraidc.ir/iran-cdn"
     },
     "Abralytics": {
         "cats": [
@@ -4139,7 +4185,8 @@
             "payg"
         ],
         "saas": true,
-        "website": "https://www.algolia.com"
+        "website": "https://www.algolia.com",
+        "xhr": "\\.algolia\\.net$"
     },
     "Algolia DocSearch": {
         "cats": [
@@ -4878,6 +4925,25 @@
         "scriptSrc": "cdn\\.getambassador\\.com/",
         "website": "https://www.getambassador.com"
     },
+    "Amelia": {
+        "cats": [
+            72
+        ],
+        "description": "Amelia is a WordPress plugin for managing appointment and event bookings.",
+        "dom": "div.amelia-v2-booking[id^='amelia-v2-booking-']",
+        "icon": "Amelia.svg",
+        "js": {
+            "wpAmeliaUrls.wpAmeliaPluginAjaxURL": "[?&]action=wpamelia_api(?:&|$)"
+        },
+        "oss": true,
+        "pricing": [
+            "recurring",
+            "onetime",
+            "freemium"
+        ],
+        "requires": "WordPress",
+        "website": "https://wpamelia.com"
+    },
     "American Express": {
         "cats": [
             41
@@ -5299,6 +5365,26 @@
             "(?!angular\\.io)\\bangular.{0,32}\\.js"
         ],
         "website": "https://angularjs.org"
+    },
+    "Anigu": {
+        "cats": [
+            53
+        ],
+        "description": "Anigu helps animal shelters, boarding kennels, and daycares manage customer records, animal care, and bookings.",
+        "dom": {
+            "a[href*='.anigu.eu/']": {
+                "attributes": {
+                    "href": "^https://[a-z0-9-]+\\.anigu\\.eu/(?:pension/new-booking|login)/?(?:[?#]|$)"
+                }
+            }
+        },
+        "icon": "Anigu.png",
+        "pricing": [
+            "recurring"
+        ],
+        "saas": true,
+        "url": "^https://[a-z0-9-]+\\.anigu\\.eu/(?:pension(?:/new-booking)?|login)/?(?:[?#]|$)",
+        "website": "https://anigu.de"
     },
     "Anima": {
         "cats": [
@@ -7735,6 +7821,7 @@
         "cats": [
             80
         ],
+        "cpe": "cpe:2.3:a:webmandesign:auberge_theme:*:*:*:*:*:wordpress:*:*",
         "description": "Auberge is a responsive WordPress theme designed for restaurants, cafes, and recipe blogs.",
         "dom": "link[href*='/wp-content/themes/auberge/']",
         "icon": "Auberge.svg",
@@ -7911,6 +7998,20 @@
             "\\bAustralia Post\\b"
         ],
         "website": "https://auspost.com.au"
+    },
+    "Autegro": {
+        "cats": [
+            6
+        ],
+        "description": "Autegro is a vehicle inventory and sales platform that integrates vehicle listings, detail pages, and lead forms into dealership websites.",
+        "dom": "script[data-ac24-widget][data-ac24-app-url='https://app.autegro.de']",
+        "icon": "Autegro.svg",
+        "pricing": [
+            "recurring"
+        ],
+        "saas": true,
+        "scriptSrc": "^https?://app\\.autegro\\.de/widget\\.js(?:\\?|$)",
+        "website": "https://www.autegro.de"
     },
     "Auth0": {
         "cats": [
@@ -8834,6 +8935,23 @@
         "saas": true,
         "website": "https://adcaptcha.com"
     },
+    "alugha": {
+        "cats": [
+            14
+        ],
+        "description": "alugha is a video hosting and localization platform with a multilingual player, subtitles, audio tracks, translation, and dubbing tools.",
+        "dom": "iframe[src^='https://alugha.com/embed/web-player'], iframe[src^='http://alugha.com/embed/web-player'], iframe[src^='//alugha.com/embed/web-player']",
+        "icon": "alugha.png",
+        "pricing": [
+            "low",
+            "freemium",
+            "recurring",
+            "payg",
+            "poa"
+        ],
+        "saas": true,
+        "website": "https://alugha.com"
+    },
     "amCharts": {
         "cats": [
             25
@@ -8991,6 +9109,32 @@
         "saas": true,
         "scripts": "cdn\\.b12\\.io",
         "website": "https://www.b12.io"
+    },
+    "B2BKing": {
+        "cats": [
+            87
+        ],
+        "description": "B2BKing is a WooCommerce plugin for wholesale pricing, business registration, quote requests, and bulk ordering.",
+        "dom": {
+            "link[id='b2bking_main_style-css'][rel='stylesheet']": {
+                "attributes": {
+                    "href": "/plugins/b2bking(?:-\\d+)?/(?:public/\\.\\./)?includes/assets/css/style(?:\\.min)?\\.css(?:[?#]|$)"
+                }
+            }
+        },
+        "icon": "B2BKing.svg",
+        "js": {
+            "b2bking_display_settings": ""
+        },
+        "oss": true,
+        "pricing": [
+            "low",
+            "recurring",
+            "onetime",
+            "freemium"
+        ],
+        "requires": "WooCommerce",
+        "website": "https://b2bkingplugin.com"
     },
     "B2C Europe": {
         "cats": [
@@ -10105,6 +10249,28 @@
         "saas": true,
         "website": "https://www.wpbeaverbuilder.com/"
     },
+    "Bed": {
+        "cats": [
+            6
+        ],
+        "description": "Bed is an ecommerce platform by Mooba for online stores and restaurants, with catalog, order, and payment management.",
+        "headers": {
+            "x-bed-platform": "^bed$"
+        },
+        "icon": "Bed.svg",
+        "js": {
+            "__BED__.platform": "^bed$"
+        },
+        "meta": {
+            "generator": "^Bed$"
+        },
+        "pricing": [
+            "recurring",
+            "payg"
+        ],
+        "saas": true,
+        "website": "https://bed.mooba.co"
+    },
     "BedBooking": {
         "cats": [
             93
@@ -10233,6 +10399,22 @@
         "saas": true,
         "scripts": "\\.beezer\\.com",
         "website": "https://www.beezer.com"
+    },
+    "Behold": {
+        "cats": [
+            5
+        ],
+        "description": "Behold provides embeddable Instagram galleries and JSON feeds for websites and apps.",
+        "dom": "behold-widget[feed-id]:not([feed-id=''])",
+        "icon": "Behold.svg",
+        "pricing": [
+            "low",
+            "freemium",
+            "recurring"
+        ],
+        "saas": true,
+        "scriptSrc": "^https?://w\\.behold\\.so/widget\\.js(?:[?#]|$)",
+        "website": "https://behold.so"
     },
     "Behzi": {
         "cats": [
@@ -10709,6 +10891,7 @@
         "cookies": {
             "_greenlight-3_0_session": ""
         },
+        "cpe": "cpe:2.3:a:bigbluebutton:bigbluebutton:*:*:*:*:*:*:*:*",
         "description": "BigBlueButton is an open-source virtual classroom and web conferencing platform for online teaching and collaboration.",
         "dom": "meta[property='og:title'][content='BigBlueButton']",
         "oss": true,
@@ -11130,6 +11313,17 @@
             "\\.bitrix24\\..+/bitrix/js/crm/form_loader\\.js"
         ],
         "website": "https://www.bitrix24.com"
+    },
+    "Bits UI": {
+        "cats": [
+            66
+        ],
+        "description": "Bits UI is an open-source headless component library for building accessible Svelte interfaces.",
+        "dom": "[id^='bits-'][data-accordion-root], [id^='bits-'][data-checkbox-root], [id^='bits-'][data-dialog-trigger], [id^='bits-'][data-dropdown-menu-trigger], [id^='bits-'][data-popover-trigger], [id^='bits-'][data-select-trigger], [id^='bits-'][data-tabs-root], [id^='bits-'][data-tooltip-trigger]",
+        "icon": "Bits UI.svg",
+        "implies": "Svelte",
+        "oss": true,
+        "website": "https://bits-ui.com"
     },
     "BittAds": {
         "cats": [
@@ -12218,7 +12412,7 @@
         "cats": [
             1
         ],
-        "cpe": "cpe:2.3:a:bolt:bolt:*:*:*:*:*:*:*:*",
+        "cpe": "cpe:2.3:a:boltcms:bolt:*:*:*:*:*:*:*:*",
         "description": "Bolt is an open-source content management system (CMS) focused on simplicity and flexibility for developers building and managing websites and web applications.",
         "icon": "Bolt CMS.svg",
         "implies": "PHP",
@@ -13454,24 +13648,6 @@
         "saas": true,
         "website": "https://www.brandnamic.com"
     },
-    "Brandquiz": {
-        "cats": [
-            73
-        ],
-        "description": "Brandquiz is a platform for creating quizzes and surveys to capture leads, collect feedback, and engage audiences.",
-        "icon": "Brandquiz.svg",
-        "js": {
-            "brandquizEmbed": ""
-        },
-        "pricing": [
-            "mid",
-            "recurring",
-            "poa"
-        ],
-        "saas": true,
-        "scriptSrc": "app\\.brandquiz\\.io",
-        "website": "https://www.brandquiz.io"
-    },
     "Braze": {
         "cats": [
             32,
@@ -13646,6 +13822,21 @@
         "scriptSrc": "/wp-content/themes/bricks/assets/",
         "website": "https://bricksbuilder.io"
     },
+    "Bricksforge": {
+        "cats": [
+            87
+        ],
+        "cpe": "cpe:2.3:a:bricksforge:bricksforge:*:*:*:*:*:wordpress:*:*",
+        "description": "Bricksforge is a WordPress plugin that extends Bricks with forms, animations, dynamic data, and workflow tools.",
+        "icon": "Bricksforge.png",
+        "pricing": [
+            "onetime",
+            "recurring"
+        ],
+        "requires": "Bricks",
+        "scriptSrc": "^https?://[^/?#]+/(?:[^?#]*/)?wp-content/plugins/bricksforge/assets/js/bricksforge_(?:elements|panel|scrollsmoother|transitions)(?:\\.min)?\\.js(?:[?#]|$)",
+        "website": "https://bricksforge.io"
+    },
     "Bricksite": {
         "cats": [
             51
@@ -13773,6 +13964,19 @@
         },
         "scriptSrc": "\\.brightspotcdn\\.com",
         "website": "https://www.brightspot.com"
+    },
+    "BrikPanel": {
+        "cats": [
+            87
+        ],
+        "description": "BrikPanel is a WooCommerce plugin for store management, sales reporting, visitor tracking, and abandoned cart recovery.",
+        "oss": true,
+        "requires": "WooCommerce",
+        "scriptSrc": [
+            "/wp-content/plugins/brikpanel-admin-panel-dashboard-for-woocommerce/front-end/products/brikpanel-variation-gallery\\.js(?:\\?ver=([0-9]+(?:\\.[0-9]+)+)(?:&|$)|[?#]|$)\\;version:\\1",
+            "/wp-content/plugins/brikpanel-admin-panel-dashboard-for-woocommerce/front-end/cart-abandonment/(?:cart-abandonment|brikpanel-consent-signal)\\.js(?:[?#]|$)"
+        ],
+        "website": "https://wordpress.org/plugins/brikpanel-admin-panel-dashboard-for-woocommerce/"
     },
     "Brilliant Web-to-Lead": {
         "cats": [
@@ -15443,6 +15647,27 @@
         "oss": true,
         "website": "https://cakephp.org"
     },
+    "Cal.com": {
+        "cats": [
+            72
+        ],
+        "description": "Cal.com is an appointment scheduling platform that provides booking pages and embeddable scheduling widgets.",
+        "dom": {
+            "script:not([src]):not([type]), script[type='text/javascript']:not([src])": {
+                "text": "\\}\\)\\(\\s*window\\s*,\\s*[\"']https://(?:app\\.)?cal\\.com/embed/embed\\.js[\"']\\s*,\\s*[\"']init[\"']\\s*\\)"
+            }
+        },
+        "icon": "Cal.com.svg",
+        "pricing": [
+            "low",
+            "freemium",
+            "recurring",
+            "poa"
+        ],
+        "saas": true,
+        "scriptSrc": "^https?://(?:app\\.)?cal\\.com/embed/embed\\.js(?:[?#]|$)",
+        "website": "https://cal.com"
+    },
     "Caldera Forms": {
         "cats": [
             87,
@@ -16445,6 +16670,24 @@
         "scriptSrc": "\\.cartera\\.com",
         "website": "https://www.cartera.com"
     },
+    "Cartface": {
+        "cats": [
+            6,
+            1
+        ],
+        "description": "Cartface is a hosted platform for building ecommerce stores and websites.",
+        "headers": {
+            "x-powered-by": "^Cartface$"
+        },
+        "js": {
+            "Cartface.platform": "^Cartface$"
+        },
+        "meta": {
+            "generator": "^Cartface$"
+        },
+        "saas": true,
+        "website": "https://cartface.com"
+    },
     "Cartful": {
         "cats": [
             76
@@ -16971,6 +17214,31 @@
         "saas": true,
         "website": "https://cevoid.com"
     },
+    "CeyPay": {
+        "cats": [
+            41
+        ],
+        "description": "CeyPay is a cryptocurrency payment gateway that lets merchants accept payments from exchange wallets and receive settlement in local currency.",
+        "dom": {
+            "link[rel='stylesheet'][href*='/ceypay-payment-gateway/']": {
+                "attributes": {
+                    "href": "^(?:https?://[^/?#]+)?/(?:[^?#]*/)?wp-content/plugins/ceypay-payment-gateway/(?:includes/\\.\\./)?assets/css/ceypay\\.css(?:[?#]|$)"
+                }
+            }
+        },
+        "icon": "CeyPay.svg",
+        "meta": {
+            "generator": "^CeyPay Payment Gateway(?: \\d+(?:\\.\\d+)+)?$"
+        },
+        "pricing": [
+            "low",
+            "payg",
+            "recurring"
+        ],
+        "requires": "WooCommerce",
+        "saas": true,
+        "website": "https://www.ceypay.io"
+    },
     "Cfix\u00e9": {
         "cats": [
             72
@@ -17079,16 +17347,23 @@
         ],
         "cpe": "cpe:2.3:a:chamilo:chamilo_lms:*:*:*:*:*:*:*:*",
         "description": "Chamilo is an open-source learning management and collaboration system.",
-        "dom": "link[href*='chamilo.org/']",
+        "dom": {
+            "link[rel='help']": {
+                "attributes": {
+                    "href": "^https?://(?:www\\.)?chamilo\\.org/chamilo-lms/?$"
+                }
+            }
+        },
         "headers": {
             "X-Powered-By": "Chamilo ([\\d.]+)\\;version:\\1"
         },
-        "icon": "Chamilo.png",
+        "icon": "Chamilo.svg",
         "implies": "PHP",
         "meta": {
-            "generator": "Chamilo ([\\d.]+)\\;version:\\1"
+            "generator": "^Chamilo(?: ([\\d.]+))?$\\;version:\\1"
         },
-        "website": "https://www.chamilo.org"
+        "oss": true,
+        "website": "https://chamilo.org"
     },
     "Channel.io": {
         "cats": [
@@ -19559,6 +19834,27 @@
         "scriptSrc": "static\\.cloudflareinsights\\.com/beacon(?:\\.min)?\\.js",
         "website": "https://www.cloudflare.com"
     },
+    "Cloudflare R2": {
+        "cats": [
+            63
+        ],
+        "description": "Cloudflare R2 is an S3-compatible object storage service for storing and serving unstructured data.",
+        "dom": {
+            "img[src], video[src], audio[src], source[src]": {
+                "attributes": {
+                    "src": "^(?:https?:)?//pub-[a-f0-9]{32}\\.r2\\.dev/"
+                }
+            }
+        },
+        "icon": "CloudFlare.svg",
+        "implies": "Cloudflare",
+        "pricing": [
+            "freemium",
+            "payg"
+        ],
+        "saas": true,
+        "website": "https://www.cloudflare.com/products/r2/"
+    },
     "Cloudflare Rocket Loader": {
         "cats": [
             92
@@ -20063,6 +20359,19 @@
         "scripts": "codetipi-",
         "website": "https://codetipi.com"
     },
+    "Codex": {
+        "cats": [
+            66
+        ],
+        "description": "Codex is the Wikimedia design system, providing Vue and CSS-only user interface components.",
+        "dom": [
+            ".cdx-button.cdx-button--weight-normal, .cdx-button.cdx-button--weight-primary, .cdx-button.cdx-button--weight-quiet, .cdx-button.cdx-button--fake-button",
+            ".cdx-text-input > input.cdx-text-input__input"
+        ],
+        "icon": "Codex.svg",
+        "oss": true,
+        "website": "https://doc.wikimedia.org/codex/latest/"
+    },
     "CoffeeCup": {
         "cats": [
             51
@@ -20552,6 +20861,20 @@
         ],
         "saas": true,
         "website": "https://www.comm100.com"
+    },
+    "CommBox": {
+        "cats": [
+            52
+        ],
+        "description": "CommBox is a customer communication platform with live chat, AI agents, and automation across messaging, voice, and web channels.",
+        "dom": "#commbox_splash > svg.cb_svg",
+        "icon": "CommBox.png",
+        "pricing": [
+            "poa"
+        ],
+        "saas": true,
+        "scriptSrc": "^https?://apps\\.commbox\\.io/+Scripts/connect\\.js(?:\\?|$)",
+        "website": "https://www.commbox.io"
     },
     "Commanders Act TagCommander": {
         "cats": [
@@ -21728,23 +22051,6 @@
         "scriptSrc": "(?:app|js)\\.convertflow\\.co",
         "website": "https://www.convertflow.com"
     },
-    "ConvertKit": {
-        "cats": [
-            32,
-            75
-        ],
-        "description": "ConvertKit is an email marketing tool built for content creators.",
-        "dom": "form[action*='.convertkit.com'], link[href*='.convertkit.com']",
-        "icon": "ConvertKit.svg",
-        "pricing": [
-            "low",
-            "freemium",
-            "recurring"
-        ],
-        "saas": true,
-        "scriptSrc": "\\.convertkit\\.com",
-        "website": "https://convertkit.com"
-    },
     "Convertcart": {
         "cats": [
             32
@@ -21864,6 +22170,23 @@
         "saas": true,
         "scriptSrc": "cdn\\.convertri\\.com/",
         "website": "https://www.convertri.com"
+    },
+    "Converty": {
+        "cats": [
+            6
+        ],
+        "description": "Converty is an ecommerce platform for creating online stores and managing products, orders, payments, and shipping.",
+        "icon": "Converty.svg",
+        "js": {
+            "convertySDK.getStoreInfo": ""
+        },
+        "pricing": [
+            "freemium",
+            "payg",
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://converty.shop"
     },
     "Converzee": {
         "cats": [
@@ -22037,6 +22360,7 @@
             67,
             87
         ],
+        "cpe": "cpe:2.3:a:hu-manity:cookie_notice_\\&_compliance_for_gdpr_\\/_ccpa:*:*:*:*:*:wordpress:*:*",
         "description": "Cookie Notice provides a simple.",
         "icon": "Cookie Notice.svg",
         "scriptSrc": "/wp-content/plugins/cookie-notice/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1",
@@ -22120,6 +22444,25 @@
             "cookiehub\\.net/.*\\.js"
         ],
         "website": "https://www.cookiehub.com"
+    },
+    "CookieOfficer": {
+        "cats": [
+            67
+        ],
+        "description": "CookieOfficer is a consent management platform with cookie scanning, script blocking, and consent logging.",
+        "icon": "CookieOfficer.svg",
+        "js": {
+            "__coConsent.open": ""
+        },
+        "pricing": [
+            "low",
+            "recurring",
+            "freemium",
+            "poa"
+        ],
+        "saas": true,
+        "scriptSrc": "^https://cdn\\.cookieofficer\\.com/s/co-[a-z0-9]+\\.js(?:[?#]|$)",
+        "website": "https://cookieofficer.com"
     },
     "CookieTractor": {
         "cats": [
@@ -23720,6 +24063,7 @@
         "description": "c15t is an open source framework for managing cookies, consent, and privacy compliance.",
         "icon": "c15t.svg",
         "js": {
+            "c15t.pkg": "^@c15t/",
             "c15tStore.getInitialState": ""
         },
         "oss": true,
@@ -23946,6 +24290,24 @@
         "scriptSrc": "/d3(?:\\. v\\d+)?(?:\\.min)?\\.js",
         "website": "https://d3js.org"
     },
+    "D4 Core": {
+        "cats": [
+            18
+        ],
+        "cookies": {
+            "CSRF_D4": ""
+        },
+        "description": "D4 Core is a PHP web application framework.",
+        "headers": {
+            "X-Powered-By": "(?:^|,\\s*)D4 Core(?:\\s+([\\d.]+))?(?:\\s*,|$)\\;version:\\1"
+        },
+        "icon": "D4 Core.png",
+        "implies": "PHP",
+        "meta": {
+            "generator": "^(?:D4 Core(?: v?([\\d.]+))?|D4 - Web Application Framework)$\\;version:\\1"
+        },
+        "website": "https://d4.si"
+    },
     "DCKAP Commerce": {
         "cats": [
             6
@@ -24072,6 +24434,24 @@
         "saas": true,
         "scriptSrc": "\\.dish\\.co",
         "website": "https://www.dish.co/XX"
+    },
+    "DIVA": {
+        "cats": [
+            5
+        ],
+        "description": "DIVA is a product configuration and visualization platform for the furniture industry.",
+        "icon": "DIVA.png",
+        "js": {
+            "CrystaldesignDivaCore.useDivaCore": "",
+            "DivaUtils.getCurrentTraceId": ""
+        },
+        "pricing": [
+            "recurring",
+            "poa"
+        ],
+        "saas": true,
+        "scriptSrc": "^https?://cdn\\.jsdelivr\\.net/npm/@crystaldesign/diva-core@\\d+\\.\\d+\\.\\d+/build/umd/diva-core\\.umd\\.min\\.js(?:[?#]|$)",
+        "website": "https://diva-portal.de"
     },
     "DM Polopoly": {
         "cats": [
@@ -24252,6 +24632,18 @@
             "\\bDachser\\b"
         ],
         "website": "https://www.dachser.com"
+    },
+    "DadeSaz": {
+        "cats": [
+            1
+        ],
+        "description": "DadeSaz is a Persian website builder and content management system for creating websites, online stores, and blogs.",
+        "icon": "DadeSaz.png",
+        "meta": {
+            "generator": "^DadeSaz$"
+        },
+        "saas": true,
+        "website": "https://dadesite.ir"
     },
     "Daily Deals": {
         "cats": [
@@ -24806,6 +25198,18 @@
             12
         ],
         "description": "Datastar is a lightweight framework for developing websites and real-time collaborative web applications.",
+        "dom": {
+            "[data-init]": {
+                "attributes": {
+                    "data-init": "@(?:get|post|put|patch|delete)\\("
+                }
+            },
+            "[data-signals] [data-on\\:click]": {
+                "attributes": {
+                    "data-on:click": "\\$\\w"
+                }
+            }
+        },
         "icon": "Datastar.svg",
         "oss": true,
         "scriptSrc": "https?://(?:[^/]+/.*)?datastar\\.js(?:\\?.*)?$",
@@ -26551,6 +26955,21 @@
         "website": "https://www.docusign.com",
         "xhr": "docusign\\.net"
     },
+    "Docus": {
+        "cats": [
+            4
+        ],
+        "css": "\\.docus-sub-header\\s*\\{[^}]*--ui-header-height:\\s*112px",
+        "description": "Docus is an open-source documentation framework built with Nuxt and Markdown.",
+        "icon": "Docus.svg",
+        "implies": "Nuxt.js",
+        "js": {
+            "__NUXT__.config.public.docus": ""
+        },
+        "oss": true,
+        "scripts": "apiPath:\"/__docus__/assistant\"",
+        "website": "https://docus.dev"
+    },
     "Docusaurus": {
         "cats": [
             4,
@@ -28213,21 +28632,19 @@
         "cats": [
             6
         ],
-        "description": "Easy Orders is an ecommerce platform that offers a pricing plan where users can create their online store and pay a fee of 0.5 EGP per order.",
-        "dom": "img[src*='easyorders.fra1.digitaloceanspaces.com/'], link[href*='easyorders.fra1.digitaloceanspaces.com/']",
+        "description": "Easy Orders is a hosted ecommerce platform for creating online stores and managing products and orders.",
         "icon": "Easy Orders.svg",
-        "implies": [
-            "PostgreSQL",
-            "Go",
-            "Node.js"
-        ],
+        "js": {
+            "__NEXT_DATA__.assetPrefix": "^https://cdn\\.easyorders\\.shop/?$"
+        },
         "pricing": [
+            "mid",
+            "recurring",
             "payg"
         ],
-        "requires": "Next.js",
         "saas": true,
-        "website": "https://www.easy-orders.net",
-        "xhr": "api\\.easy-orders\\.net/"
+        "website": "https://www.easyorders.eg",
+        "xhr": "^api\\.easy-orders\\.net$"
     },
     "Easy Redirects": {
         "cats": [
@@ -28839,6 +29256,20 @@
         "saas": true,
         "website": "https://www.editplus.com"
     },
+    "Edito CMS": {
+        "cats": [
+            1
+        ],
+        "description": "Edito CMS is a content management system for websites and portals, with multisite management, editorial workflows and user permissions.",
+        "icon": "Edito CMS.svg",
+        "meta": {
+            "generator": "^(?:www\\.ideo\\.pl,\\s*)?edito - www\\.edito\\.pl$"
+        },
+        "pricing": [
+            "onetime"
+        ],
+        "website": "https://www.edito.pl"
+    },
     "Editor.js": {
         "cats": [
             24
@@ -28929,6 +29360,25 @@
         "saas": true,
         "scriptSrc": "/wp-content/plugins/edwiser-bridge(?:-sso|-pro)?/public/assets/js/.+\\.js\\?ver=(\\d+(?:\\.\\d+)+)\\;version:\\1",
         "website": "https://edwiser.org"
+    },
+    "Eekaam": {
+        "cats": [
+            6
+        ],
+        "description": "Eekaam is a hosted ecommerce platform for building and managing online stores.",
+        "icon": "Eekaam.svg",
+        "js": {
+            "Eekaam.shop": ".+"
+        },
+        "meta": {
+            "generator": "^Eekaam$"
+        },
+        "pricing": [
+            "low",
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://eekaam.com"
     },
     "Effiliation": {
         "cats": [
@@ -29289,6 +29739,26 @@
         "scripts": "app\\.elenore\\.io",
         "website": "https://elenore.io"
     },
+    "Elephantfy": {
+        "cats": [
+            6
+        ],
+        "description": "Elephantfy is a Brazilian ecommerce platform for creating and managing online stores.",
+        "headers": {
+            "x-powered-by": "^Elephantfy(?:/[\\d.]+)?$"
+        },
+        "icon": "Elephantfy.png",
+        "meta": {
+            "generator": "^Elephantfy$"
+        },
+        "pricing": [
+            "freemium",
+            "low",
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://elephantfy.com.br"
+    },
     "Elevar": {
         "cats": [
             10
@@ -29536,6 +30006,19 @@
         "saas": true,
         "scriptSrc": "embed\\.elromco\\.com/",
         "website": "https://www.elromco.com"
+    },
+    "EmDash": {
+        "cats": [
+            1
+        ],
+        "description": "EmDash is an open-source content management system built for Astro.",
+        "dom": "emdash-live-search[data-config] input.emdash-live-search-input[type='search']",
+        "headers": {
+            "Server-Timing": "(?:^|,\\s*)render;dur=\\d+;desc=\"Page render\",\\s*mw;dur=\\d+;desc=\"Total middleware\",\\s*db\\.total;dur=\\d+;desc=\"DB total\",\\s*db\\.count;dur=\\d+;desc=\"Query count\"(?:,|$)"
+        },
+        "icon": "EmDash.svg",
+        "oss": true,
+        "website": "https://emdashcms.com"
     },
     "EmailJS": {
         "cats": [
@@ -30434,7 +30917,7 @@
         "cats": [
             27
         ],
-        "cpe": "cpe:2.3:a:erlang:erlang%2fotp:*:*:*:*:*:*:*:*",
+        "cpe": "cpe:2.3:a:erlang:erlang\\/otp:*:*:*:*:*:*:*:*",
         "description": "Erlang is a general-purpose, concurrent, functional programming language, and a garbage-collected runtime system.",
         "headers": {
             "Server": "Erlang( OTP/(?:[\\d.ABR-]+))?\\;version:\\1"
@@ -30724,6 +31207,23 @@
         "saas": true,
         "scriptSrc": "\\.etracker\\.com",
         "website": "https://www.etracker.com"
+    },
+    "Eturnity Solar Calculator": {
+        "cats": [
+            5
+        ],
+        "description": "Eturnity Solar Calculator is an embeddable tool that estimates solar energy production, installation costs, and the profitability of photovoltaic systems.",
+        "dom": {
+            "iframe[src]": {
+                "attributes": {
+                    "src": "^https?://(?:rechner\\.eturnity\\.ch|solarrechner\\.eturnity\\.io)/[\\w-]+/(?:[?#]|$)"
+                }
+            }
+        },
+        "icon": "Eturnity.svg",
+        "saas": true,
+        "url": "^https?://(?:rechner\\.eturnity\\.ch|solarrechner\\.eturnity\\.io)/[\\w-]+/(?:[?#]|$)",
+        "website": "https://eturnity.com/eturnity-calculator"
     },
     "Euroweb": {
         "cats": [
@@ -31220,7 +31720,7 @@
             18,
             22
         ],
-        "cpe": "cpe:2.3:a:expressjs:express:*:*:*:*:*:*:*:*",
+        "cpe": "cpe:2.3:a:openjsf:express:*:*:*:*:*:node.js:*:*",
         "description": "Express is a minimal web framework for building HTTP servers and APIs in Node.js.",
         "headers": {
             "X-Powered-By": "^Express(?:$|,)"
@@ -31972,6 +32472,19 @@
         "scriptSrc": "eucookie\\.eu/public/gdpr-cookie-consent\\.js",
         "website": "https://www.eucookie.eu/"
     },
+    "evoSeller": {
+        "cats": [
+            32
+        ],
+        "description": "evoSeller is a marketing automation platform that tracks storefront visits and connects customer activity with campaigns and cart recovery.",
+        "icon": "evoSeller.svg",
+        "js": {
+            "evoSeller.track": "^true$"
+        },
+        "saas": true,
+        "scriptSrc": "^https://api\\.evoseller\\.com/tracker\\.js\\?key=[a-f0-9]{32}(?:[&#]|$)",
+        "website": "https://evoseller.com"
+    },
     "ewiz commerce": {
         "cats": [
             6
@@ -32118,6 +32631,20 @@
         "requires": "jQuery",
         "saas": true,
         "website": "https://fmgsuite.com"
+    },
+    "FOWS AI": {
+        "cats": [
+            1
+        ],
+        "description": "FOWS AI is a hosted website builder and content management system with AI-assisted publishing.",
+        "dom": "script[src='/fows-forms.js']",
+        "icon": "FOWS AI.svg",
+        "pricing": [
+            "low",
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://www.fows.ai"
     },
     "FUDforum": {
         "cats": [
@@ -32656,6 +33183,7 @@
             "Fastly-Debug-Digest": "",
             "Vary": "Fastly-SSL",
             "X-Fastly-Request-ID": "",
+            "X-Served-By": "^cache-[a-z]{3}(?:-[a-z]+)?[0-9]+-[a-z]{3}(?:,\\s*cache-[a-z]{3}(?:-[a-z]+)?[0-9]+-[a-z]{3})*$",
             "server": "Fastly",
             "x-fastly-origin": "",
             "x-fastly-request-id": "",
@@ -32995,6 +33523,22 @@
         ],
         "saas": true,
         "website": "https://fenicio.io"
+    },
+    "Fenikya": {
+        "cats": [
+            6
+        ],
+        "description": "Fenikya is a hosted ecommerce platform for creating online stores and managing products, orders, marketplace integrations, payments, and shipping.",
+        "icon": "Fenikya.svg",
+        "meta": {
+            "generator": "^Fenikya$"
+        },
+        "pricing": [
+            "freemium",
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://fenikya.com"
     },
     "Fera": {
         "cats": [
@@ -35196,6 +35740,23 @@
         "scripts": "app\\.formwise\\.ai",
         "website": "https://www.formwise.ai"
     },
+    "FormalMonkey": {
+        "cats": [
+            1
+        ],
+        "description": "FormalMonkey is a content management system and visual website builder with managed hosting and self-hosted deployment options.",
+        "icon": "FormalMonkey.svg",
+        "js": {
+            "__GLOBAL_SEO__.faviconSizes": ""
+        },
+        "pricing": [
+            "low",
+            "onetime",
+            "freemium"
+        ],
+        "saas": true,
+        "website": "https://formalmonkey.com"
+    },
     "Formalize CSS": {
         "cats": [
             66
@@ -35240,7 +35801,6 @@
             "recurring"
         ],
         "saas": true,
-        "scripts": "format\\.com",
         "website": "https://www.format.com"
     },
     "Formbricks": {
@@ -36984,8 +37544,8 @@
         ],
         "description": "Fynd Platform is a subscription based software as a service where brands can mange their catalog, send marketing sms/emailers and sell their products.",
         "icon": "Fynd Platform.svg",
-        "implies": "Vue.js",
         "js": {
+            "FPI.event.events": "",
             "__fyndAction": ""
         },
         "pricing": [
@@ -37086,7 +37646,7 @@
             18,
             53
         ],
-        "cpe": "cpe:2.3:a:glpi-project:glpi:*:*:*:*:*:*:*:* ",
+        "cpe": "cpe:2.3:a:glpi-project:glpi:*:*:*:*:*:*:*:*",
         "description": "GLPI is an open-source IT Asset Management, issue tracking and service desk system.",
         "dom": {
             "div[id*='footer-login'] > a": {
@@ -37488,8 +38048,8 @@
         ],
         "description": "Gcore is a public cloud and content delivery network (CDN) company.",
         "headers": {
-            "x-id": "^[\\w-]+-gc\\d{2}$",
-            "x-id-fe": "^[\\w-]+-gc\\d{2}$"
+            "x-id": "^[\\w-]+-gc\\d+$",
+            "x-id-fe": "^[\\w-]+-gc\\d+$"
         },
         "icon": "Gcore.svg",
         "pricing": [
@@ -39980,7 +40540,16 @@
             41
         ],
         "description": "Google Pay is a digital wallet platform and online payment system developed by Google to power in-app and tap-to-pay purchases on mobile devices, enabling users to make payments with Android phones, tablets or watches.",
-        "dom": "[aria-labelledby='pi-google_pay'], ul[data-shopify-buttoncontainer] li",
+        "dom": {
+            "#express-checkout-wallets-wrapper iframe#GOOGLE_PAY-iframe": {
+                "attributes": {
+                    "src": "^https://checkout\\.shopify\\.com/[0-9]+/sandboxes/wallets\\?(?:[^#]*&)?wallet=GOOGLE_PAY(?:&|$)"
+                }
+            },
+            "[aria-labelledby='pi-google_pay'], ul[data-shopify-buttoncontainer] li": {
+                "exists": ""
+            }
+        },
         "icon": "Google.svg",
         "scriptSrc": [
             "pay\\.google\\.com/([a-z/]+)/pay\\.js"
@@ -40256,6 +40825,19 @@
         "saas": true,
         "scriptSrc": "\\.grade\\.us",
         "website": "https://www.grade.us"
+    },
+    "Gradual": {
+        "cats": [
+            2
+        ],
+        "description": "Gradual is a community platform for hosting events, publishing content and courses, and connecting members.",
+        "icon": "Gradual.png",
+        "pricing": [
+            "poa"
+        ],
+        "saas": true,
+        "scripts": "GradualPublicLayout",
+        "website": "https://www.gradual.com"
     },
     "Grafana": {
         "cats": [
@@ -41175,6 +41757,19 @@
         "saas": true,
         "website": "https://www.freeguppy.org"
     },
+    "Gupshup": {
+        "cats": [
+            52
+        ],
+        "description": "Gupshup is a conversational messaging platform that provides website chatbots and customer support automation.",
+        "icon": "Gupshup.svg",
+        "saas": true,
+        "scriptSrc": [
+            "^https?://web-widget\\.gupshup\\.io/v3/demo/static/js/sdk\\.js(?:[?#]|$)",
+            "^https?://[a-z0-9-]+\\.gupshup\\.io/libs/websdk/js/chatSDK\\.js(?:[?#]|$)"
+        ],
+        "website": "https://www.gupshup.ai"
+    },
     "Gupy": {
         "cats": [
             101
@@ -41321,6 +41916,7 @@
         "cookies": {
             "h2o_casper": ""
         },
+        "cpe": "cpe:2.3:a:dena:h2o:*:*:*:*:*:*:*:*",
         "description": "H2O is a fast and secure HTTP/2 server written in C by Kazuho Oku.",
         "headers": {
             "Server": "^h2o(?:/)?([\\d\\.]+)?\\;version:\\1"
@@ -41512,7 +42108,7 @@
         "cats": [
             12
         ],
-        "cpe": "cpe:2.3:a:handlebars.js_project:handlebars.js:*:*:*:*:*:*:*:*",
+        "cpe": "cpe:2.3:a:handlebarsjs:handlebars:*:*:*:*:*:*:*:*",
         "description": "Handlebars is a JavaScript library used to create reusable webpage templates.",
         "dom": "script[type='text/x-handlebars-template']",
         "icon": "Handlebars.svg",
@@ -42013,6 +42609,27 @@
         "saas": true,
         "scriptSrc": "widget\\.gethearth\\.com",
         "website": "https://gethearth.com"
+    },
+    "Hearthis": {
+        "cats": [
+            5
+        ],
+        "description": "Hearthis is an audio sharing and streaming platform with embeddable players for tracks, playlists, profiles, and live streams.",
+        "dom": {
+            "iframe[src]": {
+                "attributes": {
+                    "src": "^(?:https?:)?//hearthis\\.at/(?:embed/|set/[^/?#]+/embed/|[^/?#]+/live/embed/)"
+                }
+            }
+        },
+        "icon": "Hearthis.png",
+        "pricing": [
+            "low",
+            "recurring",
+            "freemium"
+        ],
+        "saas": true,
+        "website": "https://hearthis.at"
     },
     "Heartland Payment Systems": {
         "cats": [
@@ -44272,6 +44889,20 @@
         "scriptSrc": "//hantana\\.org/widget",
         "website": "https://hantana.org/"
     },
+    "headful": {
+        "cats": [
+            1
+        ],
+        "description": "headful is a hosted content management system that uses AI agents to build and maintain business websites.",
+        "dom": "[data-headful-page-binding] [data-headful-site-frame='true']",
+        "icon": "headful.png",
+        "pricing": [
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://headful.io",
+        "xhr": "^cache\\.headful\\.io$"
+    },
     "hoolah": {
         "cats": [
             91
@@ -44644,8 +45275,11 @@
         "cats": [
             6
         ],
-        "description": "Ideasoft is a Turkish software company providing web-based software solutions, software design, ecommerce solutions, and other services.",
-        "icon": "Ideasoft.svg",
+        "description": "Ideasoft is a hosted ecommerce platform for creating and managing online stores.",
+        "icon": "Ideasoft.png",
+        "meta": {
+            "copyright": "IdeaSoft Ak\u0131ll\u0131 E-Ticaret"
+        },
         "pricing": [
             "mid",
             "recurring"
@@ -44653,7 +45287,8 @@
         "saas": true,
         "scriptSrc": [
             "\\.myideasoft\\.com/([\\d.]+)\\;version:\\1",
-            "\\.ideasoft\\.dev/"
+            "\\.ideasoft\\.dev/",
+            "/(?:idea|shop)/[a-z]{2}/\\d+/themes/selftpl_[a-f\\d]+/renders/javascript/"
         ],
         "website": "https://www.ideasoft.com.tr"
     },
@@ -44996,6 +45631,26 @@
         "scriptSrc": "\\.immerss\\.live/",
         "website": "https://www.immerss.live"
     },
+    "Immomig": {
+        "cats": [
+            53,
+            1
+        ],
+        "description": "Immomig is real estate CRM and brokerage software with an integrated website content management system.",
+        "dom": {
+            "footer #footer_copyright": {
+                "text": "^(?:Software|Logiciel) Immomig\u00ae 2004-[0-9]{4} (?:by|par|von) IMMOMIG SA"
+            }
+        },
+        "icon": "Immomig.svg",
+        "pricing": [
+            "mid",
+            "recurring",
+            "poa"
+        ],
+        "saas": true,
+        "website": "https://www.immomig.ch"
+    },
     "Immutable.js": {
         "cats": [
             59
@@ -45309,6 +45964,23 @@
         },
         "icon": "Includable.svg",
         "website": "https://includable.com"
+    },
+    "Inclusify": {
+        "cats": [
+            68
+        ],
+        "description": "Inclusify provides a website accessibility widget, automated audits, and compliance reports.",
+        "icon": "Inclusify.svg",
+        "js": {
+            "Inclusify.__inclusify": "^true$"
+        },
+        "pricing": [
+            "low",
+            "freemium",
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://inclusifyapp.com"
     },
     "Incomaker": {
         "cats": [
@@ -45722,6 +46394,35 @@
         "scriptSrc": "script\\.inputflow\\.io",
         "website": "https://inputflow.com"
     },
+    "InsForge": {
+        "cats": [
+            47
+        ],
+        "description": "InsForge is an open-source backend platform that provides authentication, databases, storage, compute, and an AI gateway.",
+        "icon": "InsForge.svg",
+        "oss": true,
+        "pricing": [
+            "low",
+            "freemium",
+            "payg",
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://insforge.dev",
+        "xhr": "^[a-z0-9]{8}\\.(?:us-east|eu-central)\\.insforge\\.app$"
+    },
+    "Inshop": {
+        "cats": [
+            6
+        ],
+        "description": "Inshop is a hosted ecommerce platform for building and managing online stores.",
+        "icon": "Inshop.svg",
+        "meta": {
+            "generator": "^Inshop$"
+        },
+        "saas": true,
+        "website": "https://www.myinshop.com"
+    },
     "Insider": {
         "cats": [
             97
@@ -45983,6 +46684,22 @@
             "heatmap-events-collector\\.instapage\\.com"
         ],
         "website": "https://instapage.com"
+    },
+    "Instatic": {
+        "cats": [
+            1
+        ],
+        "description": "Instatic is an open-source, self-hosted visual CMS and website builder that publishes static HTML and CSS.",
+        "dom": {
+            "head:has(link[rel='stylesheet'][href^='/_instatic/css/framework-']) > link[rel='stylesheet'][href^='/_instatic/css/style-']": {
+                "attributes": {
+                    "href": "^/_instatic/css/style-[a-f0-9]+\\.css(?:\\?|$)"
+                }
+            }
+        },
+        "icon": "Instatic.svg",
+        "oss": true,
+        "website": "https://instatic.com"
     },
     "Instatus": {
         "cats": [
@@ -46784,11 +47501,14 @@
         "cats": [
             1
         ],
-        "description": "i-motor is a platform that enhances automotive dealer websites by providing, connected solutions to improve the online experience.",
+        "description": "iMotor is a website and inventory management platform for automotive dealerships.",
         "dom": "link[href*='.i-motor.com.au/']",
+        "headers": {
+            "X-Powered-By": "^iMotor$"
+        },
         "icon": "i-motor.svg",
         "saas": true,
-        "website": "https://www.i-motor.com.au"
+        "website": "https://www.imotor.com.au"
     },
     "iAdvize": {
         "cats": [
@@ -47201,6 +47921,29 @@
         "saas": true,
         "website": "https://www.insided.com"
     },
+    "involve.me": {
+        "cats": [
+            73
+        ],
+        "description": "involve.me is a platform for creating interactive quizzes, surveys, forms, and calculators to collect and qualify leads.",
+        "icon": "involve.me.svg",
+        "js": {
+            "brandquiz.main_domain": "^involve\\.me$",
+            "brandquizEmbed": ""
+        },
+        "pricing": [
+            "low",
+            "freemium",
+            "recurring",
+            "poa"
+        ],
+        "saas": true,
+        "scriptSrc": [
+            "^https?://app\\.brandquiz\\.io/",
+            "^https?://[a-z0-9-]+\\.involve\\.me/embed(?:[/?]|$)"
+        ],
+        "website": "https://www.involve.me"
+    },
     "ip-api": {
         "cats": [
             79
@@ -47319,6 +48062,23 @@
         "saas": true,
         "website": "https://ipstack.com",
         "xhr": "api\\.ipstack\\.com"
+    },
+    "ispmanager": {
+        "cats": [
+            9
+        ],
+        "cpe": "cpe:2.3:a:ispmanager:ispmanager:*:*:*:*:*:*:*:*",
+        "description": "ispmanager is a Linux hosting control panel for managing websites, domains, email, databases, and servers.",
+        "dom": "isp-root isp-login-form",
+        "icon": "ispmanager.svg",
+        "js": {
+            "pageInfo.url": "^https?://[^/]+/ispmgr(?:[?#]|$)"
+        },
+        "pricing": [
+            "low",
+            "recurring"
+        ],
+        "website": "https://www.ispmanager.com"
     },
     "iubenda": {
         "cats": [
@@ -48365,6 +49125,20 @@
         "saas": true,
         "website": "https://jottful.com"
     },
+    "Journey CMS": {
+        "cats": [
+            1
+        ],
+        "description": "Journey CMS is a content management system by SameUp with multilingual publishing, page templates, and role-based access.",
+        "headers": {
+            "x-powered-by": "^Journey CMS$"
+        },
+        "icon": "Journey CMS.png",
+        "meta": {
+            "generator": "^Journey CMS$"
+        },
+        "website": "https://www.sameup.co/journey-cms"
+    },
     "JouwWeb": {
         "cats": [
             1,
@@ -48383,6 +49157,27 @@
         "saas": true,
         "scriptSrc": "(?:cdn)?\\.(?:jwwb|jouwweb)\\.nl/",
         "website": "https://www.jouwweb.nl"
+    },
+    "Joy Loyalty": {
+        "cats": [
+            84
+        ],
+        "description": "Joy Loyalty is a Shopify app for points programs, referrals, VIP tiers, and customer rewards.",
+        "dom": "div.joy-points-calculator__block--embed",
+        "icon": "Joy Loyalty.svg",
+        "js": {
+            "avadaJoyRerenderCalculator": "",
+            "avadaJoyTrigger": ""
+        },
+        "pricing": [
+            "low",
+            "recurring",
+            "payg",
+            "freemium"
+        ],
+        "requires": "Shopify",
+        "saas": true,
+        "website": "https://joy.so"
     },
     "JsObservable": {
         "cats": [
@@ -48847,7 +49642,7 @@
         "cats": [
             59
         ],
-        "cpe": "cpe:2.3:a:jquery:jquery_ui:*:*:*:*:*:*:*:*",
+        "cpe": "cpe:2.3:a:jqueryui:jquery_ui:*:*:*:*:*:jquery:*:*",
         "description": "jQuery UI is a collection of GUI widgets, animated visual effects, and themes implemented with jQuery, Cascading Style Sheets, and HTML.",
         "icon": "jQuery UI.svg",
         "implies": "jQuery",
@@ -48942,6 +49737,7 @@
         "cats": [
             19
         ],
+        "cpe": "cpe:2.3:a:joomlaworks:k2:*:*:*:*:*:joomla\\!:*:*",
         "description": "K2 is a content management extension for Joomla, developed by JoomlaWorks, that enhances Joomla's capabilities by providing features like rich content forms, nested categories, tags, comments, and more.",
         "icon": "K2.svg",
         "js": {
@@ -49904,6 +50700,22 @@
         "saas": true,
         "website": "https://keybase.io/"
     },
+    "Keycloak": {
+        "cats": [
+            69
+        ],
+        "cookies": {
+            "KC_RESTART": ""
+        },
+        "cpe": "cpe:2.3:a:redhat:keycloak:*:*:*:*:*:*:*:*",
+        "description": "Keycloak is an open-source identity and access management system.",
+        "dom": "#kc-form-login[action*='/realms/'][action*='/login-actions/authenticate']",
+        "icon": "Keycloak.svg",
+        "implies": "Java",
+        "oss": true,
+        "url": "^https?://[^/]+/(?:auth/)?realms/[^/?#]+/protocol/openid-connect/auth(?:[/?#]|$)",
+        "website": "https://www.keycloak.org/"
+    },
     "Keymailer": {
         "cats": [
             32
@@ -49961,7 +50773,7 @@
             29,
             25
         ],
-        "cpe": "cpe:2.3:a:elasticsearch:kibana:*:*:*:*:*:*:*:*",
+        "cpe": "cpe:2.3:a:elastic:kibana:*:*:*:*:*:*:*:*",
         "description": "Kibana is an open-source data visualization dashboard for Elasticsearch.",
         "headers": {
             "kbn-name": "kibana",
@@ -50186,10 +50998,9 @@
         "cpe": "cpe:2.3:a:getkirby:kirby:*:*:*:*:*:*:*:*",
         "description": "Kirby is a file-based content management system (CMS) that simplifies website and web application development by using text files for content management instead of a traditional database.",
         "dom": {
-            "[content*='/media/pages/'], [href*='/media/pages/'], [src*='/media/pages/'], [srcset*='/media/pages/']": {
+            "[content*='/media/pages/'], [src*='/media/pages/'], [srcset*='/media/pages/']": {
                 "attributes": {
                     "content": "/media/pages/.+/[a-f\\d]{10}-\\d+/",
-                    "href": "/media/pages/.+/[a-f\\d]{10}-\\d+/",
                     "src": "/media/pages/.+/[a-f\\d]{10}-\\d+/",
                     "srcset": "/media/pages/.+/[a-f\\d]{10}-\\d+/"
                 }
@@ -50220,18 +51031,23 @@
     },
     "Kit": {
         "cats": [
-            32
+            32,
+            75
         ],
-        "description": "Kit is a platform that provides email, mobile, and social list management tools for organizing, managing, and engaging contact audiences across digital communication channels.",
+        "description": "Kit, formerly ConvertKit, is an email marketing platform for creators with signup forms, newsletters, and automation.",
+        "dom": "form[action*='.convertkit.com'], link[href*='.convertkit.com']",
         "icon": "Kit.svg",
         "pricing": [
+            "low",
             "freemium",
-            "mid",
             "recurring"
         ],
         "saas": true,
-        "scriptSrc": "www\\.fanbridge\\.com/",
-        "website": "https://kit.com/fanbridge"
+        "scriptSrc": [
+            "\\.convertkit\\.com",
+            "www\\.fanbridge\\.com/"
+        ],
+        "website": "https://kit.com"
     },
     "Kitcart": {
         "cats": [
@@ -51208,6 +52024,23 @@
         "saas": true,
         "website": "https://www.kopage.com"
     },
+    "Koral": {
+        "cats": [
+            76
+        ],
+        "description": "Koral is a visual discovery platform offering image search, product recommendations, and virtual try-on through embeddable widgets and APIs.",
+        "dom": "div#koral-widget",
+        "icon": "Koral.svg",
+        "js": {
+            "koralInitializeWidgets": ""
+        },
+        "pricing": [
+            "mid",
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://koral.nu"
+    },
     "Kotisivukone": {
         "cats": [
             1
@@ -51383,6 +52216,16 @@
         "saas": true,
         "scriptSrc": "\\.prod\\.kulea\\.marketing/",
         "website": "https://kulea.ma"
+    },
+    "Kumo": {
+        "cats": [
+            66
+        ],
+        "description": "Kumo is Cloudflare's open-source React UI component library, with accessible components built on Base UI.",
+        "dom": "[data-kumo-component]",
+        "icon": "Kumo.svg",
+        "oss": true,
+        "website": "https://kumo-ui.com"
     },
     "Kundo": {
         "cats": [
@@ -53150,6 +53993,7 @@
             21,
             87
         ],
+        "cpe": "cpe:2.3:a:lifterlms:lifterlms:*:*:*:*:*:wordpress:*:*",
         "description": "LifterLMS is a learning management system plugin for WordPress.",
         "dom": "link#lifterlms-styles-css",
         "icon": "LifterLMS.svg",
@@ -54475,6 +55319,21 @@
         "scriptSrc": "cdn\\.(?:lr-ingest|logrocket)\\.(?:com|io)",
         "website": "https://logrocket.com"
     },
+    "LogaTech": {
+        "cats": [
+            1
+        ],
+        "description": "LogaTech is a modular multi-tenant platform for building and managing content, ecommerce, CRM, learning, and community websites.",
+        "headers": {
+            "X-Powered-By": "^LogaTech$"
+        },
+        "icon": "LogaTech.png",
+        "meta": {
+            "generator": "^LogaTech$"
+        },
+        "saas": true,
+        "website": "https://logatech.net"
+    },
     "Logaholic": {
         "cats": [
             10
@@ -54906,6 +55765,23 @@
         ],
         "saas": true,
         "website": "https://www.loqate.com"
+    },
+    "Lork": {
+        "cats": [
+            51
+        ],
+        "description": "Lork is an AI website builder for creating, editing, and publishing websites from text prompts.",
+        "icon": "Lork.png",
+        "js": {
+            "__lorkAnalyticsInstalled": "^true$"
+        },
+        "pricing": [
+            "low",
+            "freemium",
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://lork.dev"
     },
     "LotLinx": {
         "cats": [
@@ -55534,6 +56410,7 @@
             "mdui.Drawer": ""
         },
         "oss": true,
+        "scriptSrc": "^https?://cdnjs\\.cloudflare\\.com/ajax/libs/mdui/(\\d+\\.\\d+\\.\\d+)/mdui(?:\\.(?:esm|global))?(?:\\.min)?\\.js(?:[?#]|$)\\;version:\\1",
         "scripts": "www\\.mdui\\.org",
         "website": "https://www.mdui.org"
     },
@@ -57551,11 +58428,25 @@
         "saas": true,
         "website": "https://about.mattermost.com"
     },
+    "Matterport": {
+        "cats": [
+            5
+        ],
+        "description": "Matterport hosts interactive 3D virtual tours that websites can embed in their pages.",
+        "dom": "iframe[src^='https://my.matterport.com/show/?m='], iframe[src^='//my.matterport.com/show/?m=']",
+        "icon": "Matterport.svg",
+        "pricing": [
+            "freemium",
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://matterport.com"
+    },
     "Mautic": {
         "cats": [
             32
         ],
-        "cpe": "cpe:2.3:a:mautic:mautic:*:*:*:*:*:*:*:*",
+        "cpe": "cpe:2.3:a:acquia:mautic:*:*:*:*:*:*:*:*",
         "description": "Mautic is a free and open-source marketing automation tool for Content Management, Social Media, Email Marketing, and can be used for the integration of social networks, campaign management, forms, questionnaires, reports, etc.",
         "icon": "mautic.svg",
         "js": {
@@ -57722,6 +58613,23 @@
         "saas": true,
         "scriptSrc": "\\.mayson\\.app/assets/index-[A-Za-z0-9]+\\.js",
         "website": "https://mayson.dev"
+    },
+    "Maz UI": {
+        "cats": [
+            66
+        ],
+        "description": "Maz UI is an open-source library of UI components, themes, and tools for Vue and Nuxt applications.",
+        "dom": {
+            ".m-reset-css:is(.m-btn, .m-input, .m-select, .m-card)": {
+                "exists": ""
+            },
+            "style#maz-theme-css": {
+                "text": "--maz-primary\\s*:"
+            }
+        },
+        "icon": "Maz UI.svg",
+        "oss": true,
+        "website": "https://maz-ui.com"
     },
     "Mazeed+": {
         "cats": [
@@ -58394,6 +59302,7 @@
             25
         ],
         "dom": "div[class*='mermaid']",
+        "icon": "Mermaid.svg",
         "js": {
             "mermaid": ""
         },
@@ -58450,6 +59359,26 @@
         "requires": "WordPress",
         "scriptSrc": "/wp-content/plugins/ml-slider(?:-pro)?/",
         "website": "https://www.metaslider.com"
+    },
+    "Metabase": {
+        "cats": [
+            10
+        ],
+        "cpe": "cpe:2.3:a:metabase:metabase:*:*:*:*:*:*:*:*",
+        "description": "Metabase is an open-source business intelligence tool for querying databases and building dashboards and reports.",
+        "dom": "script#_metabaseBootstrap[type='application/json']",
+        "icon": "Metabase.svg",
+        "js": {
+            "MetabaseBootstrap.version.tag": "^v?(\\d+(?:\\.\\d+)+)$\\;version:\\1"
+        },
+        "oss": true,
+        "pricing": [
+            "mid",
+            "freemium",
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://www.metabase.com"
     },
     "Meteor": {
         "cats": [
@@ -59250,6 +60179,22 @@
         "saas": true,
         "scriptSrc": "api\\.minerstat\\.com",
         "website": "https://minerstat.com"
+    },
+    "MingCute": {
+        "cats": [
+            17
+        ],
+        "description": "MingCute is an open-source icon library for web and mobile interfaces.",
+        "dom": {
+            "[class*='i-mingcute-']": {
+                "attributes": {
+                    "class": "(?:^|\\s)i-mingcute-[a-z0-9-]+-(?:line|fill)(?:\\s|$)"
+                }
+            }
+        },
+        "icon": "MingCute.svg",
+        "oss": true,
+        "website": "https://www.mingcute.com"
     },
     "MiniBC": {
         "cats": [
@@ -60064,6 +61009,20 @@
         "scriptSrc": "mollom(?:\\.min)?\\.js",
         "website": "https://mollom.com"
     },
+    "Momants": {
+        "cats": [
+            52
+        ],
+        "description": "Momants is an AI customer support and ticketing platform for events, festivals, and visitor attractions.",
+        "dom": "[data-agent][data-src='https://api-widget.momants.ai/widget.js']",
+        "icon": "Momants.svg",
+        "pricing": [
+            "poa"
+        ],
+        "saas": true,
+        "scriptSrc": "^https?://api-widget\\.momants\\.ai/widget\\.js(?:\\?|$)",
+        "website": "https://www.momants.ai"
+    },
     "Momence": {
         "cats": [
             72,
@@ -60726,6 +61685,13 @@
             1
         ],
         "cpe": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:*:*:*:*",
+        "dom": {
+            "form[method='get']:has(input[name='search']) input[type='hidden'][name='IncludeBlogs']": {
+                "attributes": {
+                    "value": "^[0-9]+(?:,[0-9]+)*$"
+                }
+            }
+        },
         "icon": "Movable Type.svg",
         "meta": {
             "generator": "Movable Type"
@@ -60839,7 +61805,16 @@
             52
         ],
         "description": "Muchat is a customer support tool that uses artificial intelligence to deliver personalized conversations by leveraging customer data.",
-        "dom": "div[class^='muchat-chatbox'], style[data-emotion*='muchat-chatbox-bubble']",
+        "dom": {
+            "div[class^='muchat-chatbox'], style[data-emotion*='muchat-chatbox-bubble']": {
+                "exists": ""
+            },
+            "iframe[src*='widget.mu.chat/widget-v2']": {
+                "attributes": {
+                    "src": "^https://widget\\.mu\\.chat/widget-v2\\?(?:[^#]*&)?website_token=[^&#]+(?:[&#]|$)"
+                }
+            }
+        },
         "icon": "Muchat.svg",
         "js": {
             "Muchat": ""
@@ -61018,9 +61993,15 @@
     },
     "Mux": {
         "cats": [
+            14,
             10
         ],
-        "description": "Mux is a platform offering integration to monitor video streaming performance using minimal lines of code.",
+        "description": "Mux is a video platform that provides streaming infrastructure, playback, and video analytics.",
+        "dom": [
+            "iframe[src*='player.mux.com/']",
+            "mux-player",
+            "mux-video"
+        ],
         "icon": "Mux.svg",
         "js": {
             "MuxVideoElement": "",
@@ -62635,7 +63616,10 @@
         "js": {
             "NETO": ""
         },
-        "scriptSrc": "jquery\\.neto.*\\.js",
+        "scriptSrc": [
+            "assets\\.netostatic\\.com/ecommerce/[\\d.]+/assets/js/common/webstore/main\\.js",
+            "jquery\\.neto.*\\.js"
+        ],
         "website": "https://www.neto.com.au"
     },
     "Netop": {
@@ -64681,6 +65665,25 @@
         "saas": true,
         "website": "https://www.okendo.io"
     },
+    "Okito Cookie Consent": {
+        "cats": [
+            67
+        ],
+        "description": "Okito Cookie Consent is a consent management platform with customizable cookie banners, preference controls, cookie scanning, and consent records.",
+        "dom": "#okito-consent-root[data-okito-cmp='true']",
+        "icon": "Okito.svg",
+        "js": {
+            "OkitoCMP.getConsent": ""
+        },
+        "pricing": [
+            "low",
+            "freemium",
+            "recurring",
+            "poa"
+        ],
+        "saas": true,
+        "website": "https://okito.com"
+    },
     "Okta": {
         "cats": [
             69
@@ -64752,6 +65755,23 @@
         ],
         "saas": true,
         "website": "https://www.oleoshop.com"
+    },
+    "Olimpia": {
+        "cats": [
+            62
+        ],
+        "description": "Olimpia is a cloud platform for deploying web applications, databases, and object storage.",
+        "headers": {
+            "x-olimpia": "^1$"
+        },
+        "icon": "Olimpia.svg",
+        "pricing": [
+            "low",
+            "recurring",
+            "payg"
+        ],
+        "saas": true,
+        "website": "https://olimpia.dev"
     },
     "Olvy": {
         "cats": [
@@ -65670,6 +66690,23 @@
         "saas": true,
         "website": "https://www.open-xchange.com/"
     },
+    "OpenAI Ads Measurement Pixel": {
+        "cats": [
+            36
+        ],
+        "description": "OpenAI Ads Measurement Pixel is a browser SDK for measuring website events that can be attributed to ads in ChatGPT.",
+        "dom": {
+            "script[data-bc-cookie-consent][type='text/plain']": {
+                "text": "bzrcdn\\.openai\\.com/sdk/oaiq\\.min\\.js"
+            }
+        },
+        "icon": "OpenAI Ads Measurement Pixel.svg",
+        "js": {
+            "oaiq": ""
+        },
+        "scriptSrc": "^https://bzrcdn\\.openai\\.com/sdk/oaiq\\.min\\.js(?:[?#]|$)",
+        "website": "https://developers.openai.com/ads/measurement-pixel"
+    },
     "OpenBSD httpd": {
         "cats": [
             22
@@ -65842,7 +66879,7 @@
             10
         ],
         "cpe": "cpe:2.3:a:openpanel:openpanel:*:*:*:*:*:*:*:*",
-        "description": "OpenPanel is an open-source analytics library that enables developers to track and analyze user behavior, providing real-time insights and data visualization for improved decision-making across various platforms.",
+        "description": "OpenPanel is an open-source web and product analytics platform.",
         "icon": "OpenPanel.svg",
         "js": {
             "openpanel.api": ""
@@ -65854,7 +66891,8 @@
         ],
         "saas": true,
         "scriptSrc": "//openpanel\\.dev/",
-        "website": "https://openpanel.dev"
+        "website": "https://openpanel.dev",
+        "xhr": "api\\.openpanel\\.dev"
     },
     "OpenPay": {
         "cats": [
@@ -66803,6 +67841,23 @@
         "scriptSrc": "cdn\\.ordersify\\.com/sdk/productalerts-shopify\\.js",
         "website": "https://ordersify.com/products/product-alerts"
     },
+    "Ordertracker": {
+        "cats": [
+            100
+        ],
+        "description": "Ordertracker is a Shopify app that provides branded order tracking pages, shipment updates, notifications, and product recommendations.",
+        "dom": ".ot-tracking-wrapper[data-shop$=\".myshopify.com\"][data-config] form#ot-tracking-form",
+        "icon": "Ordertracker.svg",
+        "pricing": [
+            "low",
+            "freemium",
+            "recurring"
+        ],
+        "requires": "Shopify",
+        "saas": true,
+        "scriptSrc": "^(?:(?:https?:)?//[^/]+)?/apps/ordertracker/tracker(?:[?#]|$)",
+        "website": "https://www.ordertracker.com/shopify"
+    },
     "Oreed": {
         "cats": [
             21
@@ -67462,7 +68517,16 @@
         },
         "cpe": "cpe:2.3:a:php:php:*:*:*:*:*:*:*:*",
         "description": "PHP is a server-side scripting language commonly used to build dynamic websites and web applications.",
-        "dom": "form[action*='login_process.php'], form[action*='assets/mail.php']",
+        "dom": {
+            "form[action*='login_process.php'], form[action*='assets/mail.php']": {
+                "exists": ""
+            },
+            "html:not(:has(base[href])) ul:has(a:is([href='index.php'], [href='./index.php'], [href^='./index.php?'])) a[href*='.php']": {
+                "attributes": {
+                    "href": "^(?:\\./)?(?!index\\.php(?:[?#]|$))[\\w-]+\\.php(?:[?#]|$)"
+                }
+            }
+        },
         "headers": {
             "Server": "php/?([\\d.]+)?\\;version:\\1",
             "Set-Cookie": "PHPSESSID=",
@@ -68284,12 +69348,12 @@
             59
         ],
         "description": "Paraglide JS is a compiler-based i18n library that emits tree-shakable message functions for optimized localization workflows.",
-        "icon": "ParaglideJS.svg",
+        "icon": "ParaglideJS.png",
         "js": {
             "__paraglide": ""
         },
         "oss": true,
-        "website": "https://inlang.com/m/gerre34r/library-inlang-paraglideJs"
+        "website": "https://paraglidejs.com"
     },
     "ParcelPanel": {
         "cats": [
@@ -68830,6 +69894,11 @@
         "cpe": "cpe:2.3:a:paypal:paypal:*:*:*:*:*:*:*:*",
         "description": "PayPal is an online payments system that supports online money transfers and serves as an electronic alternative to traditional paper methods like checks and money orders.",
         "dom": {
+            "#express-checkout-wallets-wrapper iframe#PAYPAL_EXPRESS-iframe": {
+                "attributes": {
+                    "src": "^https://checkout\\.shopify\\.com/[0-9]+/sandboxes/wallets\\?(?:[^#]*&)?wallet=PAYPAL_EXPRESS(?:&|$)"
+                }
+            },
             "button": {
                 "text": "PayPal"
             },
@@ -69975,6 +71044,27 @@
         "saas": true,
         "scriptSrc": "booking-widget\\.phorestcdn\\.com/",
         "website": "https://www.phorest.com"
+    },
+    "Phosphor Icons": {
+        "cats": [
+            17
+        ],
+        "description": "Phosphor Icons is an open-source icon library available as web fonts and framework components.",
+        "dom": {
+            "i:is(.ph, .ph-thin, .ph-light, .ph-bold, .ph-fill, .ph-duotone)": {
+                "attributes": {
+                    "class": "(?:^|\\s)ph-(?!(?:thin|light|bold|fill|duotone)(?:\\s|$))[a-z][a-z0-9]*(?:-[a-z0-9]+)*(?:\\s|$)"
+                }
+            },
+            "link[rel=\"stylesheet\"]": {
+                "attributes": {
+                    "href": "^https?://(?:cdn\\.jsdelivr\\.net/npm|unpkg\\.com)/@phosphor-icons/web(?:@([0-9]+\\.[0-9]+\\.[0-9]+))?/src/(?:regular|thin|light|bold|fill|duotone)/style\\.css(?:[?#]|$)\\;version:\\1"
+                }
+            }
+        },
+        "icon": "Phosphor Icons.svg",
+        "oss": true,
+        "website": "https://phosphoricons.com"
     },
     "Photo Gallery": {
         "cats": [
@@ -71147,7 +72237,7 @@
         "cookies": {
             "PLAY_SESSION": ""
         },
-        "cpe": "cpe:2.3:a:playframework:play_framework:*:*:*:*:*:*:*:*",
+        "cpe": "cpe:2.3:a:lightbend:play_framework:*:*:*:*:*:*:*:*",
         "icon": "Play.svg",
         "implies": "Scala",
         "website": "https://www.playframework.com"
@@ -71519,6 +72609,29 @@
         "saas": true,
         "scripts": "analytics\\.plytix\\.com",
         "website": "https://www.plytix.com"
+    },
+    "PmWiki": {
+        "cats": [
+            8
+        ],
+        "cpe": "cpe:2.3:a:pmwiki:pmwiki:*:*:*:*:*:*:*:*",
+        "description": "PmWiki is an open-source wiki engine for creating and maintaining collaborative websites.",
+        "dom": {
+            "html:has(#wikitext) link[rel~='stylesheet'][href*='pmwiki.css']": {
+                "attributes": {
+                    "href": "^[^?#]*/pub/skins/[^/?#]+/(?:css/)?pmwiki\\.css(?:[?#]|$)"
+                }
+            },
+            "html:has(#wikitext) script[src*='pmwiki-utils.js']": {
+                "attributes": {
+                    "src": "^[^?#]*/pub/(?:lib/)?pmwiki-utils\\.js(?:[?#]|$)"
+                }
+            }
+        },
+        "icon": "PmWiki.svg",
+        "implies": "PHP",
+        "oss": true,
+        "website": "https://www.pmwiki.org"
     },
     "Po.st": {
         "cats": [
@@ -73332,6 +74445,23 @@
         "scriptSrc": "//shopify\\.privy\\.com/",
         "website": "https://apps.shopify.com/privy"
     },
+    "Pro Cloudify": {
+        "cats": [
+            88
+        ],
+        "description": "Pro Cloudify is a web hosting provider offering shared, WordPress, and static website hosting.",
+        "headers": {
+            "hosting": "^Pro Cloudify$",
+            "x-powered-by": "^Pro Cloudify$"
+        },
+        "icon": "Pro Cloudify.png",
+        "pricing": [
+            "low",
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://procloudify.com"
+    },
     "ProProfs Quiz Maker": {
         "cats": [
             5
@@ -73908,6 +75038,25 @@
         "scripts": "app\\.proposify\\.com",
         "website": "https://www.proposify.com"
     },
+    "Prosopo Procaptcha": {
+        "cats": [
+            16
+        ],
+        "description": "Prosopo Procaptcha is an open-source CAPTCHA service that protects online forms from bots and automated abuse.",
+        "dom": "prosopo-procaptcha",
+        "icon": "Prosopo.svg",
+        "js": {
+            "procaptcha.render": ""
+        },
+        "oss": true,
+        "pricing": [
+            "freemium",
+            "recurring"
+        ],
+        "saas": true,
+        "scriptSrc": "^https?://js\\.prosopo\\.io/js/procaptcha\\.bundle(?:\\.iife)?\\.js(?:[?#]|$)",
+        "website": "https://prosopo.io/products/procaptcha/"
+    },
     "Prospa": {
         "cats": [
             91
@@ -74204,6 +75353,9 @@
             "React",
             "Laravel"
         ],
+        "js": {
+            "webpackChunkpterodactyl_panel": ""
+        },
         "oss": true,
         "website": "https://pterodactyl.io"
     },
@@ -75008,9 +76160,6 @@
         ],
         "cpe": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*",
         "description": "Python is a general-purpose programming language used for web development, automation, data, and scientific computing.",
-        "headers": {
-            "Server": "(?:^|\\s)Python(?:/([\\d.]+))?\\;version:\\1"
-        },
         "icon": "Python.svg",
         "website": "https://python.org"
     },
@@ -75509,6 +76658,28 @@
         "scriptSrc": "app\\.qoreai\\.com",
         "website": "https://www.qoreai.com"
     },
+    "Qorfechi": {
+        "cats": [
+            1
+        ],
+        "description": "Qorfechi is a hosted website builder and content management platform with online store, booking, and course modules.",
+        "headers": {
+            "X-Powered-By": "^QorfeChi$"
+        },
+        "icon": "Qorfechi.svg",
+        "js": {
+            "Qorfechi.platform": "^Qorfechi$"
+        },
+        "meta": {
+            "generator": "^QorfeChi$"
+        },
+        "pricing": [
+            "recurring",
+            "poa"
+        ],
+        "saas": true,
+        "website": "https://qorfechi.com"
+    },
     "Qpien": {
         "cats": [
             52
@@ -75909,7 +77080,7 @@
         "cats": [
             6
         ],
-        "cpe": "cpe:2.3:a:opensolution:quick_cart:*:*:*:*:*:*:*:*",
+        "cpe": "cpe:2.3:a:opensolution:quick.cart:*:*:*:*:*:*:*:*",
         "icon": "Quick.Cart.png",
         "meta": {
             "generator": "Quick\\.Cart(?: v([\\d.]+))?\\;version:\\1"
@@ -76349,7 +77520,7 @@
         "cats": [
             4
         ],
-        "cpe": "cpe:2.3:a:dave_thomas:rdoc:*:*:*:*:*:*:*:*",
+        "cpe": "cpe:2.3:a:ruby-lang:rdoc:*:*:*:*:*:ruby:*:*",
         "description": "RDoc produces HTML and command-line documentation for Ruby projects.",
         "dom": "link[href*='rdoc-style.css']",
         "icon": "RDoc.png",
@@ -77501,7 +78672,10 @@
             "React.version": "^([\\d\\.]+)$\\;version:\\1",
             "ReactOnRails": "",
             "__REACT_ON_RAILS_EVENT_HANDLERS_RAN_ONCE__": "",
-            "__isReactFizzContext": ""
+            "__isReactFizzContext": "",
+            "__remixContext": "",
+            "__remixRouteModules": "",
+            "__remixRouter": ""
         },
         "meta": {
             "description": "^Web site created using create-react-app$",
@@ -77518,6 +78692,30 @@
             "https://react\\.dev/errors/.{0,250}Minified React error #"
         ],
         "website": "https://reactjs.org"
+    },
+    "React Aria": {
+        "cats": [
+            59
+        ],
+        "description": "React Aria is an open-source library of unstyled React components and hooks for building accessible user interfaces.",
+        "dom": {
+            "[class^='react-aria-'], [class*=' react-aria-']": {
+                "exists": ""
+            },
+            "[data-rac]": {
+                "exists": ""
+            },
+            "[data-react-aria-pressable='true']": {
+                "exists": ""
+            },
+            "[id^='react-aria-']": {
+                "exists": ""
+            }
+        },
+        "icon": "React Aria.svg",
+        "implies": "React",
+        "oss": true,
+        "website": "https://react-aria.adobe.com"
     },
     "React Bricks": {
         "cats": [
@@ -77761,6 +78959,26 @@
         "scripts": "api\\.reaktion\\.com",
         "website": "https://reaktion.com"
     },
+    "Real Cookie Banner": {
+        "cats": [
+            67,
+            87
+        ],
+        "description": "Real Cookie Banner is a WordPress plugin for managing cookie consent, blocking services before consent, and recording consent choices.",
+        "icon": "Real Cookie Banner.svg",
+        "js": {
+            "realCookieBanner.slug": "^real-cookie-banner(?:-pro)?$",
+            "realCookieBanner.version": "^([0-9]+(?:\\.[0-9]+)+)$\\;version:\\1"
+        },
+        "oss": true,
+        "pricing": [
+            "low",
+            "freemium",
+            "recurring"
+        ],
+        "requires": "WordPress",
+        "website": "https://devowl.io/wordpress-real-cookie-banner/"
+    },
     "Real Geeks": {
         "cats": [
             51,
@@ -77815,6 +79033,22 @@
         "saas": true,
         "scriptSrc": "app\\.realsatisfied\\.com",
         "website": "https://www.realsatisfied.com"
+    },
+    "RealWork": {
+        "cats": [
+            90
+        ],
+        "description": "RealWork is a review management and neighborhood marketing platform for home service businesses, with website widgets that display customer reviews and completed projects.",
+        "icon": "RealWork.svg",
+        "js": {
+            "rwlPlugin.init": "^true$"
+        },
+        "pricing": [
+            "recurring"
+        ],
+        "saas": true,
+        "scriptSrc": "^https?://app\\.realworklabs\\.com/static/plugin/loader\\.js(?:[?#]|$)",
+        "website": "https://www.realworklabs.com"
     },
     "Really Simple CAPTCHA": {
         "cats": [
@@ -78399,6 +79633,7 @@
         "cats": [
             87
         ],
+        "cpe": "cpe:2.3:a:redux:gutenberg_template_library_\\&_redux_framework:*:*:*:*:*:wordpress:*:*",
         "description": "Redux Framework is a modular PHP library that allows developers to create customizable settings panels and controls for WordPress projects, providing a consistent user interface for managing options and settings.",
         "icon": "Redux Framework.svg",
         "meta": {
@@ -78739,6 +79974,17 @@
         },
         "website": "https://www.reinvigorate.net"
     },
+    "Reka UI": {
+        "cats": [
+            66
+        ],
+        "description": "Reka UI is an open-source library of accessible, unstyled user interface components for Vue.",
+        "dom": "[data-reka-collection-item], button[aria-haspopup='menu'][id^='reka-dropdown-menu-trigger-']",
+        "icon": "Reka UI.svg",
+        "oss": true,
+        "requires": "Vue.js",
+        "website": "https://reka-ui.com"
+    },
     "Rela": {
         "cats": [
             32
@@ -78891,11 +80137,9 @@
             18,
             22
         ],
-        "description": "Remix is a React framework used for server-side rendering (SSR).",
+        "description": "Remix is a full-stack JavaScript framework built on web standards.",
+        "dom": "script[type='importmap'][data-rmx-import-map]",
         "icon": "Remix.svg",
-        "implies": [
-            "React"
-        ],
         "js": {
             "__remixContext": "",
             "__remixRouteModules": "",
@@ -79896,6 +81140,31 @@
         ],
         "saas": true,
         "website": "https://www.revieve.com"
+    },
+    "Review Growth": {
+        "cats": [
+            90
+        ],
+        "description": "Review Growth is a review management platform with an embeddable widget for displaying customer reviews.",
+        "dom": {
+            "iframe[title=\"Review Display\"]": {
+                "attributes": {
+                    "src": "^https?://(?:www\\.)?reviewgrowth\\.ai/wall/[a-z0-9_-]+(?:[?#]|$)"
+                }
+            },
+            "script[data-wall-id]:not([data-wall-id=\"\"])": {
+                "attributes": {
+                    "src": "^https?://(?:www\\.)?reviewgrowth\\.ai/wall\\.js(?:[?#]|$)"
+                }
+            }
+        },
+        "icon": "Review Growth.png",
+        "pricing": [
+            "mid",
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://www.reviewgrowth.ai"
     },
     "Review Stars": {
         "cats": [
@@ -82096,6 +83365,21 @@
         },
         "website": "https://saber.land/"
     },
+    "Sadrhub": {
+        "cats": [
+            6
+        ],
+        "description": "Sadrhub is a cloud-based ecommerce platform for creating and managing online stores.",
+        "icon": "Sadrhub.png",
+        "meta": {
+            "generator": "^sadrhub\\.com$"
+        },
+        "pricing": [
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://sadrhub.com"
+    },
     "SafeBase": {
         "cats": [
             16
@@ -83146,6 +84430,20 @@
         "scriptSrc": "cdn-prod\\.scalefast\\.com/(?:.+\\.js\\?version=([\\d\\.]+))?\\;version:\\1",
         "website": "https://www.scalefast.com"
     },
+    "Scalingo": {
+        "cats": [
+            62
+        ],
+        "description": "Scalingo is a cloud platform for deploying and hosting web applications and databases.",
+        "icon": "Scalingo.svg",
+        "pricing": [
+            "low",
+            "recurring",
+            "payg"
+        ],
+        "url": "^https?://[a-z0-9-]+\\.osc-(?:secnum-)?fr1\\.scalingo\\.io(?::[0-9]+)?/",
+        "website": "https://scalingo.com"
+    },
     "ScanNet Webshop": {
         "cats": [
             6
@@ -83351,6 +84649,23 @@
         },
         "scriptSrc": "cdn.cxc.scorpion.direct",
         "website": "https://www.scorpion.co/"
+    },
+    "Scrapive": {
+        "cats": [
+            32
+        ],
+        "description": "Scrapive is an ecommerce marketing platform with product reviews, question-and-answer widgets, price history, social proof, and WhatsApp automation.",
+        "icon": "Scrapive.png",
+        "js": {
+            "__SCRAPIVE_EMBED__": "^true$"
+        },
+        "pricing": [
+            "recurring",
+            "poa"
+        ],
+        "saas": true,
+        "scriptSrc": "^https?://scrapive\\.com/scrapive-embed\\.iife\\.js(?:\\?|$)",
+        "website": "https://scrapive.com"
     },
     "Screets": {
         "cats": [
@@ -83761,6 +85076,18 @@
         "scriptSrc": "\\.segmate\\.io/",
         "website": "https://segmateapp.com"
     },
+    "Segmage": {
+        "cats": [
+            97
+        ],
+        "description": "Segmage is a customer data platform that unifies customer profiles and automates personalized marketing across channels.",
+        "icon": "Segmage.svg",
+        "js": {
+            "Segmage.0.1": "^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$"
+        },
+        "saas": true,
+        "website": "https://segmage.com"
+    },
     "Segmanta": {
         "cats": [
             73
@@ -83959,7 +85286,8 @@
         "cats": [
             6
         ],
-        "description": "Selify is an ecommerce platform for launching and managing online stores with integrated checkout and storefront tooling.",
+        "description": "Selify is an ecommerce SaaS platform for social media sales automation, enabling merchants to launch and manage online stores with integrated checkout tools.",
+        "icon": "Selify.svg",
         "meta": {
             "application-name": "^Selify$",
             "generator": "^Selify$"
@@ -84624,6 +85952,33 @@
         "saas": true,
         "scriptSrc": "cdn\\.seon\\.io/",
         "website": "https://seon.io"
+    },
+    "SepehrCloud": {
+        "cats": [
+            31
+        ],
+        "description": "SepehrCloud is the content delivery network used by Sepehr's hosted storefronts.",
+        "headers": {
+            "Server": "^SepehrCloud$"
+        },
+        "icon": "SepehrCloud.png",
+        "website": "https://sepehrcc.com"
+    },
+    "Sepid": {
+        "cats": [
+            21
+        ],
+        "css": "--sepid-primary-main",
+        "description": "Sepid is a learning management system for creating and selling online courses.",
+        "dom": "a[href='https://sepid.org/'] img[src='/sepid-logo-dark.svg'][alt='\u0633\u067e\u06cc\u062f']",
+        "icon": "Sepid.svg",
+        "pricing": [
+            "low",
+            "freemium",
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://sepid.org"
     },
     "Seravo": {
         "cats": [
@@ -85525,6 +86880,21 @@
         ],
         "saas": true,
         "website": "https://www.shopfactory.com"
+    },
+    "ShopFast": {
+        "cats": [
+            6
+        ],
+        "description": "ShopFast is a hosted ecommerce platform for selling digital products with customizable storefronts and automatic delivery.",
+        "dom": "html:has(meta[name='sf:page-type']) script#sf-skeletons[type='application/json']",
+        "icon": "ShopFast.svg",
+        "pricing": [
+            "low",
+            "recurring",
+            "freemium"
+        ],
+        "saas": true,
+        "website": "https://shopfa.st"
     },
     "ShopGate": {
         "cats": [
@@ -88209,6 +89579,15 @@
         "scriptSrc": "\\.sketchanet\\.com/",
         "website": "https://www.sketchanet.com/"
     },
+    "Skiko": {
+        "cats": [
+            25
+        ],
+        "description": "Skiko provides Kotlin bindings for the Skia graphics library and manages rendering contexts on the web and other platforms.",
+        "oss": true,
+        "scripts": "org_jetbrains_skiko_node_RenderNodeContextKt_RenderNodeContext_1nMake\\s*:\\s*\\(\\)\\s*=>",
+        "website": "https://github.com/JetBrains/skiko"
+    },
     "Skilldo": {
         "cats": [
             1
@@ -88670,6 +90049,19 @@
         ],
         "website": "https://www.sliderrevolution.com"
     },
+    "Slim Framework": {
+        "cats": [
+            18
+        ],
+        "cookies": {
+            "slim_session": ""
+        },
+        "description": "Slim is an open-source PHP microframework for building web applications and APIs.",
+        "icon": "Slim Framework.png",
+        "implies": "PHP",
+        "oss": true,
+        "website": "https://www.slimframework.com"
+    },
     "Slim Select": {
         "cats": [
             59
@@ -88711,6 +90103,21 @@
         "saas": true,
         "scriptSrc": "app\\.getslingshot\\.com/",
         "website": "https://getslingshot.com"
+    },
+    "Slotted": {
+        "cats": [
+            72
+        ],
+        "description": "Slotted is a booking and business management platform for time-based businesses.",
+        "dom": "iframe[title='Slotted booking'][src*='.slotted.so'][src*='embed=1']",
+        "icon": "Slotted.png",
+        "pricing": [
+            "low",
+            "recurring"
+        ],
+        "saas": true,
+        "url": "\\.slotted\\.so(?:/|$)",
+        "website": "https://www.slotted.so"
     },
     "Slotti": {
         "cats": [
@@ -89404,6 +90811,38 @@
         "scripts": "account\\.snatchbot\\.me",
         "website": "https://snatchbot.me"
     },
+    "Snazzy Maps": {
+        "cats": [
+            35
+        ],
+        "description": "Snazzy Maps is a service for creating, sharing, and embedding styled Google Maps.",
+        "dom": {
+            "iframe[src]": {
+                "attributes": {
+                    "src": "^(?:https?:)?//(?:www\\.)?snazzymaps\\.com/embed/\\d+(?:[/?#]|$)"
+                }
+            }
+        },
+        "icon": "Snazzy Maps.svg",
+        "website": "https://snazzymaps.com"
+    },
+    "Snazzy Maps for WordPress": {
+        "cats": [
+            35,
+            87
+        ],
+        "cpe": "cpe:2.3:a:atmist:snazzy_maps:*:*:*:*:*:wordpress:*:*",
+        "description": "Snazzy Maps for WordPress applies styles to existing Google Maps on WordPress websites.",
+        "icon": "Snazzy Maps.svg",
+        "implies": "Snazzy Maps",
+        "js": {
+            "SnazzyDataForSnazzyMaps.json": "^\\s*\\["
+        },
+        "oss": true,
+        "requires": "WordPress",
+        "scriptSrc": "/wp-content/(?:[^/]+/)*plugins/snazzy-maps/snazzymaps(?:-[a-f0-9]+)?\\.js(?:[?#]|$)",
+        "website": "https://snazzymaps.com/plugins/wordpress"
+    },
     "SniffURL": {
         "cats": [
             10
@@ -89870,7 +91309,8 @@
         ],
         "icon": "SolidJS.svg",
         "js": {
-            "Solid$$": ""
+            "Solid$$": "",
+            "_$HY.fe": ""
         },
         "oss": true,
         "scriptSrc": "www\\.solidjs\\.com",
@@ -91935,7 +93375,7 @@
         "cpe": "cpe:2.3:a:statamic:statamic:*:*:*:*:*:laravel:*:*",
         "description": "Statamic is an open-source and self-hosted content management system based on the PHP programming language.",
         "headers": {
-            "x-powered-by": "(?:^|\\r?\\n)Statamic$"
+            "x-powered-by": "(?:^|[,\\r\\n]\\s*)Statamic(?:\\s*[,\\r\\n]|$)"
         },
         "icon": "Statamic.svg",
         "implies": [
@@ -93076,6 +94516,7 @@
         "cats": [
             1
         ],
+        "cpe": "cpe:2.3:a:intelliants:subrion:*:*:*:*:*:*:*:*",
         "headers": {
             "X-Powered-CMS": "Subrion CMS"
         },
@@ -93258,9 +94699,17 @@
     },
     "SumUp": {
         "cats": [
+            6,
             41
         ],
-        "description": "SumUp is a provider of payment acceptance solutions.",
+        "description": "SumUp provides payment acceptance, point-of-sale, and online-store services.",
+        "dom": {
+            "a[aria-label='SumUp Online Store']": {
+                "attributes": {
+                    "href": "^https://www\\.sumup\\.com/[a-z]{2}-[a-z]{2}/online-store/$"
+                }
+            }
+        },
         "icon": "SumUp.svg",
         "js": {
             "SumUpCard.debug": "",
@@ -95431,11 +96880,6 @@
         "css": "--tw-(?:rotate|translate|skew|space-[xy]|divide-[xy]|text-opacity|border(?:-opacity|-style)|bg-opacity|scale|ring|blur|shadow|drop-shadow|backdrop|brightness|contrast|grayscale|hue-rotate|invert|opacity|saturate|sepia|font-weight|tracking|leading|duration|ease|content|gradient)",
         "description": "Tailwind CSS is a utility-first CSS framework for building custom user interfaces.",
         "dom": {
-            "body [class]": {
-                "attributes": {
-                    "class": "(?:^|\\s)(?:(?:sm|md|lg|xl|2xl|hover|focus|active|visited|disabled|enabled|first|last|odd|even|required|valid|invalid|checked|empty|target|open|default|indeterminate|placeholder-shown|autofill|read-only|before|after|first-letter|first-line|marker|selection|file|backdrop|placeholder|dark|motion-safe|motion-reduce|portrait|landscape|print|contrast-more|contrast-less|focus-within|focus-visible|group-hover|group-focus|peer-hover|peer-focus):)*(?:text-(?:xs|sm|base|lg|xl)|(?:bg|from|via|to|text|border|ring)-[a-z]+-[0-9]{3}|rounded-(?:md|xl|2xl|3xl|full)|shadow-(?:md|xl|2xl|inner)|[a-z-]+-\\[[^\\]]+\\])(?:\\s|$)\\;confidence:50"
-                }
-            },
             "link[rel='stylesheet'][href*='.css']": {
                 "attributes": {
                     "href": "assets.*index\\.v(\\d+\\.\\d+\\.\\d+)\\.css\\;version:\\1"
@@ -96658,6 +98102,20 @@
         "scriptSrc": "\\.thanx\\.com/",
         "website": "https://www.thanx.com"
     },
+    "That Open Engine": {
+        "cats": [
+            25
+        ],
+        "description": "That Open Engine is an open-source collection of JavaScript libraries for building browser-based BIM applications.",
+        "icon": "That Open Engine.svg",
+        "implies": "Three.js",
+        "oss": true,
+        "scripts": [
+            "@thatopen/(?:components(?:-front)?|fragments|ui(?:-obc)?|web-ifc)",
+            "FragmentsManager"
+        ],
+        "website": "https://docs.thatopen.com"
+    },
     "Thawte": {
         "cats": [
             70
@@ -97361,6 +98819,27 @@
         "scriptSrc": "/wp-content/themes/iconic-one(?:-[\\w]+)?/",
         "website": "https://themonic.com/iconic-one"
     },
+    "TheraPsy Bookings": {
+        "cats": [
+            72
+        ],
+        "description": "TheraPsy Bookings is an online appointment scheduling service for therapists with hosted booking pages and embeddable calendars.",
+        "dom": {
+            "iframe[src*=\"bookings.therapsy.at\"]": {
+                "attributes": {
+                    "src": "^https?://bookings\\.therapsy\\.at/\\?(?:[^#]*&)?id=[a-f0-9]{32}(?:[&#]|$)"
+                }
+            }
+        },
+        "icon": "TheraPsy Bookings.svg",
+        "pricing": [
+            "low",
+            "recurring"
+        ],
+        "saas": true,
+        "url": "^https?://bookings\\.therapsy\\.at/\\?(?:[^#]*&)?id=[a-f0-9]{32}(?:[&#]|$)",
+        "website": "https://www.therapsy.at/funktionen/bookings"
+    },
     "Thesis": {
         "cats": [
             10
@@ -97989,6 +99468,29 @@
         ],
         "scriptSrc": "(?://|\\.)tiiny\\.(?:host|site)/",
         "website": "https://tiiny.host"
+    },
+    "Tijara Plus": {
+        "cats": [
+            6
+        ],
+        "description": "Tijara Plus is a hosted ecommerce platform for creating online stores and managing products, payments, and shipping.",
+        "headers": {
+            "X-Tijara-Plus": "^store$"
+        },
+        "icon": "Tijara Plus.png",
+        "js": {
+            "TijaraPlus.platform": "^Tijara Plus$"
+        },
+        "meta": {
+            "generator": "^Tijara Plus$"
+        },
+        "pricing": [
+            "low",
+            "recurring",
+            "payg"
+        ],
+        "saas": true,
+        "website": "https://tijaraplus.com"
     },
     "TikShop": {
         "cats": [
@@ -99197,6 +100699,7 @@
             87,
             89
         ],
+        "cpe": "cpe:2.3:a:gtranslate:translate_wordpress_with_gtranslate:*:*:*:*:*:wordpress:*:*",
         "description": "Translate WordPress is a website translator plugin which can translate any website to any language automatically.",
         "icon": "GTranslate.svg",
         "requires": "WordPress",
@@ -99911,6 +101414,21 @@
         "saas": true,
         "scriptSrc": "api\\.trustio\\.se",
         "website": "https://trustio.se"
+    },
+    "Trustlocal": {
+        "cats": [
+            90
+        ],
+        "description": "Trustlocal is a platform for finding local service providers that offers embeddable customer review and rating widgets.",
+        "icon": "Trustlocal.svg",
+        "pricing": [
+            "recurring",
+            "payg",
+            "poa"
+        ],
+        "saas": true,
+        "scriptSrc": "^https?://static\\.trustlocal\\.de/widget/widget_(?:v2|review)\\.js(?:[?#]|$)",
+        "website": "https://trustlocal.de"
     },
     "Trustmaker": {
         "cats": [
@@ -101464,6 +102982,7 @@
         "cookies": {
             "merchello": "\\;version:7"
         },
+        "cpe": "cpe:2.3:a:umbraco:umbraco_cms:*:*:*:*:*:*:*:*",
         "description": "Umbraco is an open-source Microsoft ASP.",
         "dom": [
             "script[src*='/UmbracoForms/']",
@@ -103771,7 +105290,7 @@
         "scriptSrc": "us-content\\.vergic\\.com/",
         "website": "https://www.vergic.com"
     },
-    "Verificado": {
+    "Verificado.ai": {
         "cats": [
             90
         ],
@@ -104186,6 +105705,25 @@
         "saas": true,
         "scriptSrc": "\\.vidazoo\\.com",
         "website": "https://www.vidazoo.com"
+    },
+    "VideoAsk": {
+        "cats": [
+            110
+        ],
+        "description": "VideoAsk is a platform for creating interactive video forms and embedding conversational video widgets on websites.",
+        "icon": "VideoAsk.svg",
+        "js": {
+            "videoask.loadEmbed": ""
+        },
+        "pricing": [
+            "low",
+            "freemium",
+            "recurring"
+        ],
+        "saas": true,
+        "scriptSrc": "^https?://(?:www\\.|static\\.)?videoask\\.com/embed/embed\\.js(?:[?#]|$)",
+        "url": "^https?://(?:www\\.)?videoask\\.com/f[a-z0-9]{8}(?:[/?#]|$)",
+        "website": "https://www.videoask.com"
     },
     "VideoJS": {
         "cats": [
@@ -104821,6 +106359,7 @@
         "cats": [
             87
         ],
+        "cpe": "cpe:2.3:a:visualportfolio:visual_portfolio\\,_photo_gallery_\\&_post_grid:*:*:*:*:*:wordpress:*:*",
         "description": "Visual Portfolio is a plugin with a set of features, designed to help you create galleries that effectively display your creative projects.",
         "icon": "Visual Portfolio.svg",
         "js": {
@@ -105428,6 +106967,9 @@
             },
             ".vue-app, link[href*='docsify/themes/vue.css'], meta[data-vue-meta], div[class*='vue-scroll-picker-group'] > div[class*='vue-scroll-picker'], div[class*='Vue-Toastification__container']": {
                 "exists": ""
+            },
+            "script[type='importmap']": {
+                "text": "\"vue\"\\s*:\\s*\"https://cdnjs\\.cloudflare\\.com/ajax/libs/vue/(\\d+\\.\\d+\\.\\d+)/vue(?:\\.runtime)?\\.esm-browser(?:\\.prod)?(?:\\.min)?\\.js(?:[?#][^\"\\s]*)?\"\\;confidence:0\\;version:\\1"
             }
         },
         "icon": "vue.svg",
@@ -106126,7 +107668,7 @@
             54
         ],
         "description": "WP SEO AI is a tool that optimizes brand visibility by positioning companies as expert answers across search engines and AI platforms like Google and GPT.",
-        "dom": "script[id*='seoaic_front_main_js-js']",
+        "dom": "script[id*='seoaic_front_main_js-js'], script#seoaiwp-form-tracking-js-extra, script#seoaiwp-form-tracking-js-after",
         "icon": "WPSEOAI.svg",
         "pricing": [
             "mid",
@@ -106502,6 +108044,32 @@
         "requires": "Cart Functionality",
         "saas": true,
         "website": "https://wake.tech/wake-commerce"
+    },
+    "Wake Experience": {
+        "cats": [
+            53
+        ],
+        "description": "Wake Experience is a CRM marketing platform for customer data and automated multichannel campaigns.",
+        "icon": "Wake.svg",
+        "js": {
+            "WakeOnsitePlugin.create": ""
+        },
+        "saas": true,
+        "scriptSrc": "^https://onsite-plugin-xp\\.wake\\.tech/wake-onsite-plugin\\.umd\\.js(?:[?#]|$)",
+        "website": "https://wake.tech/wake-experience/"
+    },
+    "Waku": {
+        "cats": [
+            18
+        ],
+        "description": "Waku is a React framework for building websites and web applications with React Server Components.",
+        "icon": "Waku.png",
+        "implies": "React",
+        "js": {
+            "__WAKU_HYDRATE__": "^true$"
+        },
+        "oss": true,
+        "website": "https://waku.gg"
     },
     "WalkMe": {
         "cats": [
@@ -107974,6 +109542,9 @@
         "description": "Webx is a hosted ecommerce solution from Pakistan.",
         "dom": "div#divPowered > div > p > a[href*='.webx.pk']",
         "icon": "Webx.svg",
+        "meta": {
+            "generator": "^Webx Ecommerce$"
+        },
         "pricing": [
             "low",
             "recurring"
@@ -108170,7 +109741,7 @@
         "cookies": {
             "usces_cookie": ""
         },
-        "cpe": "cpe:2.3:a:welcart:welcart:*:*:*:*:*:*:*:*",
+        "cpe": "cpe:2.3:a:welcart:welcart_e-commerce:*:*:*:*:*:wordpress:*:*",
         "description": "Welcart is a free ecommerce plugin for WordPress with top market share in Japan.",
         "dom": "link[href*='usces_default.css'],link[href*='usces_default.min.css']",
         "icon": "Welcart.svg",
@@ -108265,7 +109836,21 @@
             52
         ],
         "description": "WhatsApp Business is a free to download app available on Android and iPhone using which businesses can connect with their customers.",
-        "dom": "a[href*='api.whatsapp.com/send'], a[href*='web.whatsapp.com/send'], div[class*='wptwa-container'], a[href*='wa.link'][target='_blank'], link[href*='plugins/creame-whatsapp-me']",
+        "dom": {
+            "a[href*='api.whatsapp.com/send'], a[href*='web.whatsapp.com/send']": {
+                "attributes": {
+                    "href": "^(?:https?:)?//(?:api|web)\\.whatsapp\\.com/send/?\\?(?:[^&#]*&)*phone=(?:\\+|%2b)?[1-9]\\d{1,14}(?:[&#]|$)"
+                }
+            },
+            "a[href*='wa.me/']": {
+                "attributes": {
+                    "href": "^https?://wa\\.me/[1-9]\\d{1,14}(?:[?#]|$)"
+                }
+            },
+            "div[class*='wptwa-container'], a[href*='wa.link'][target='_blank'], link[href*='plugins/creame-whatsapp-me']": {
+                "exists": ""
+            }
+        },
         "icon": "WhatsApp.svg",
         "scriptSrc": [
             "/plugins/creame-whatsapp-me.*joinchat\\.min\\.js"
@@ -108709,6 +110294,9 @@
         "cats": [
             1
         ],
+        "cookies": {
+            "winter_session": ""
+        },
         "cpe": "cpe:2.3:a:wintercms:winter:*:*:*:*:*:*:*:*",
         "description": "Winter CMS is an open source content management framework built on the Laravel PHP framework for rapid development.",
         "icon": "WinterCMS.svg",
@@ -108785,6 +110373,21 @@
         "saas": true,
         "scriptSrc": "wapi\\.wiremo\\.co/",
         "website": "https://wiremo.co"
+    },
+    "Wirsindhandwerk": {
+        "cats": [
+            90
+        ],
+        "description": "Wirsindhandwerk is a customer review platform for trades businesses with embeddable rating widgets.",
+        "icon": "Wirsindhandwerk.svg",
+        "pricing": [
+            "low",
+            "freemium",
+            "recurring"
+        ],
+        "saas": true,
+        "scriptSrc": "^https?://w\\.(?:wsh|wirsindhandwerk)\\.de/(?:[a-f0-9]{32}|[a-z0-9]{40})\\.js(?:[?#]|$)",
+        "website": "https://www.wirsindhandwerk.de"
     },
     "Wise Agent": {
         "cats": [
@@ -109508,8 +111111,7 @@
         "js": {
             "wp.ajax": "",
             "wp.receiveEmbedMessage": "",
-            "wp_username": "",
-            "wpb_prepare_tab_content": ""
+            "wp_username": ""
         },
         "meta": {
             "generator": "^WordPress(?: ([\\d.]+))?\\;version:\\1",
@@ -110112,6 +111714,23 @@
         "requires": "WordPress",
         "url": "^https?://[^/]+\\.wpcache\\.co",
         "website": "https://wpcache.co"
+    },
+    "wpForo": {
+        "cats": [
+            87
+        ],
+        "cpe": "cpe:2.3:a:gvectors:wpforo:*:*:*:*:*:wordpress:*:*",
+        "description": "wpForo is a WordPress plugin for building discussion forums and online communities.",
+        "dom": "link[href*='/wp-content/plugins/wpforo/'], script[src*='/wp-content/plugins/wpforo/']",
+        "icon": "wpForo.png",
+        "implies": "WordPress",
+        "oss": true,
+        "pricing": [
+            "low",
+            "freemium",
+            "onetime"
+        ],
+        "website": "https://wpforo.com"
     },
     "X-Cart": {
         "cats": [
@@ -111219,6 +112838,7 @@
             54,
             87
         ],
+        "cpe": "cpe:2.3:a:yoast:yoast_seo:*:*:*:*:*:wordpress:*:*",
         "description": "Yoast SEO is a search engine optimization plugin for WordPress and other platforms.",
         "dom": "script[class*='yoast-schema-graph']",
         "icon": "Yoast SEO.png",
@@ -111512,6 +113132,26 @@
         "scripts": "\\.youcanbook\\.me",
         "website": "https://youcanbook.me"
     },
+    "YouDraw": {
+        "cats": [
+            6
+        ],
+        "description": "YouDraw is a Brazilian print-on-demand platform with hosted storefronts, product creation, and order fulfillment.",
+        "headers": {
+            "X-Generator": "^YouDraw YD Store$"
+        },
+        "icon": "YouDraw.png",
+        "meta": {
+            "generator": "^YouDraw YD Store$"
+        },
+        "pricing": [
+            "low",
+            "freemium",
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://youdraw.com.br"
+    },
     "YouLead": {
         "cats": [
             32
@@ -111777,6 +113417,32 @@
         "saas": true,
         "scriptSrc": "my\\.zadarma\\.com",
         "website": "https://zadarma.com"
+    },
+    "Zahls.ch": {
+        "cats": [
+            41
+        ],
+        "description": "Zahls.ch is a Swiss payment platform for online payments, payment links, and embedded payment and donation forms.",
+        "dom": {
+            "iframe[allow*=\"payment\"]": {
+                "attributes": {
+                    "src": "^https?://(?!www\\.|api\\.|login\\.|signup\\.|checkout\\.)[a-z0-9-]+\\.zahls\\.ch/(?:[a-z]{2}(?:-[a-z]{2})?/)?pay\\?(?:[^#]*&)?[ctp]id=[a-f0-9]{8}(?:[&#]|$)"
+                }
+            },
+            "iframe[allowpaymentrequest]": {
+                "attributes": {
+                    "src": "^https?://checkout\\.zahls\\.ch/\\?pspId=\\d+(?:&|$)"
+                }
+            }
+        },
+        "icon": "Zahls.ch.svg",
+        "pricing": [
+            "low",
+            "payg",
+            "recurring"
+        ],
+        "saas": true,
+        "website": "https://www.zahls.ch"
     },
     "Zakeke": {
         "cats": [
@@ -112850,6 +114516,31 @@
         ],
         "saas": true,
         "website": "https://www.zoho.com/"
+    },
+    "Zoho Bookings": {
+        "cats": [
+            72
+        ],
+        "description": "Zoho Bookings is online appointment scheduling software with embeddable booking pages, calendar synchronization, and automated reminders.",
+        "dom": {
+            "iframe[src*='.zohobookings.'][src*='/portal-embed']": {
+                "attributes": {
+                    "src": "^https://[a-z0-9-]+\\.zohobookings\\.(?:com|eu)/portal-embed#/(?:customer/)?[a-z0-9_-]+(?:\\?|$)"
+                }
+            }
+        },
+        "icon": "Zoho Bookings.svg",
+        "js": {
+            "ZCB_APP.appLinkName": "^bookings$"
+        },
+        "pricing": [
+            "low",
+            "freemium",
+            "recurring"
+        ],
+        "saas": true,
+        "scriptSrc": "^https://static\\.zohocdn\\.com/bookings/V[0-9_]+/dist/common/assets/web-app-[a-f0-9]+\\.js(?:[?#]|$)",
+        "website": "https://www.zoho.com/bookings/"
     },
     "Zoho Commerce": {
         "cats": [
